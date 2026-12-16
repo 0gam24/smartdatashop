@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-16T07:25:32.778Z",
-  "elapsedMs": 1907,
+  "fetchedAt": "2026-12-16T22:42:46.993Z",
+  "elapsedMs": 3668,
   "sourceTotal": 7,
   "sourceSuccess": 7,
   "sourceFail": 0,
   "totalHeadlines": 429,
-  "uniqueKeywords": 379,
+  "uniqueKeywords": 364,
   "multiSourceCount": 100,
   "sources": [
     {
@@ -14,7 +14,7 @@
       "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01",
       "status": "ok",
       "itemCount": 29,
-      "elapsedMs": 340
+      "elapsedMs": 1390
     },
     {
       "id": "yna",
@@ -22,7 +22,7 @@
       "url": "https://www.yna.co.kr/rss/news.xml",
       "status": "ok",
       "itemCount": 120,
-      "elapsedMs": 1452
+      "elapsedMs": 1448
     },
     {
       "id": "donga",
@@ -30,7 +30,7 @@
       "url": "https://rss.donga.com/total.xml",
       "status": "ok",
       "itemCount": 50,
-      "elapsedMs": 1282
+      "elapsedMs": 1177
     },
     {
       "id": "khan",
@@ -38,7 +38,7 @@
       "url": "https://www.khan.co.kr/rss/rssdata/total_news.xml",
       "status": "ok",
       "itemCount": 50,
-      "elapsedMs": 1592
+      "elapsedMs": 1649
     },
     {
       "id": "mk",
@@ -46,7 +46,7 @@
       "url": "https://www.mk.co.kr/rss/30000001/",
       "status": "ok",
       "itemCount": 50,
-      "elapsedMs": 737
+      "elapsedMs": 3599
     },
     {
       "id": "kmib",
@@ -54,7 +54,7 @@
       "url": "https://www.kmib.co.kr/rss/data/kmibRssAll.xml",
       "status": "ok",
       "itemCount": 100,
-      "elapsedMs": 1765
+      "elapsedMs": 2020
     },
     {
       "id": "hani",
@@ -62,17 +62,155 @@
       "url": "https://www.hani.co.kr/rss",
       "status": "ok",
       "itemCount": 30,
-      "elapsedMs": 1866
+      "elapsedMs": 1952
     }
   ],
   "multiSourceKeywords": [
     {
       "term": "대통령",
-      "total": 17,
-      "sourceCount": 5,
+      "total": 27,
+      "sourceCount": 7,
       "sources": [
         "sbs",
         "yna",
+        "donga",
+        "khan",
+        "mk",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "이 대통령, 임웅순 외교부장관 임명안 재가…한미정상회담 참석할 듯"
+        },
+        {
+          "source": "sbs",
+          "title": "이 대통령, 리마 도착…페루 새 정부와 방산·AI 협력 논의"
+        },
+        {
+          "source": "sbs",
+          "title": "이 대통령, G20 계기 방미 마치고 페루로 출발…1박 2일 공식 방문"
+        }
+      ]
+    },
+    {
+      "term": "탄핵",
+      "total": 11,
+      "sourceCount": 7,
+      "sources": [
+        "sbs",
+        "yna",
+        "donga",
+        "khan",
+        "mk",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "민주당, 오늘 '조희대 탄핵' 청년 민심 간담회…대학생 의견 청취"
+        },
+        {
+          "source": "sbs",
+          "title": "[Master 8NEWS] 일단 묶어두면 임기 끝? \"선 처벌·후 심판\"…탄핵, 견제 수단인가 정치적 무기인가"
+        },
+        {
+          "source": "yna",
+          "title": "국힘, 헌재 앞 현장최고위…張, 인천서 '조희대 탄핵' 규탄대회"
+        }
+      ]
+    },
+    {
+      "term": "만에",
+      "total": 11,
+      "sourceCount": 6,
+      "sources": [
+        "sbs",
+        "yna",
+        "khan",
+        "mk",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "'복붙' 발언 하루 만에 몸 낮춘 민주…\"훈계 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "'복붙' 발언 하루 만에…\"훈계하듯 안돼\" 사과한 민주당"
+        },
+        {
+          "source": "yna",
+          "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고"
+        }
+      ]
+    },
+    {
+      "term": "삼성",
+      "total": 9,
+      "sourceCount": 6,
+      "sources": [
+        "yna",
+        "donga",
+        "khan",
+        "mk",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "김정관 '삼성 지분요구' 보도 격분에…러트닉 \"FT 기사 내려야\""
+        },
+        {
+          "source": "donga",
+          "title": "FT “러트닉, 李에 삼성 지분 15% 요구” 靑 “사실 아냐”"
+        },
+        {
+          "source": "khan",
+          "title": "러트닉, ‘삼성 지분 요구’ 보도 부인하며 김정관 장관 메시지 공개···“FT 기사 내려야”"
+        }
+      ]
+    },
+    {
+      "term": "러트닉",
+      "total": 9,
+      "sourceCount": 6,
+      "sources": [
+        "yna",
+        "donga",
+        "khan",
+        "mk",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "김정관 '삼성 지분요구' 보도 격분에…러트닉 \"FT 기사 내려야\""
+        },
+        {
+          "source": "donga",
+          "title": "FT “러트닉, 李에 삼성 지분 15% 요구” 靑 “사실 아냐”"
+        },
+        {
+          "source": "khan",
+          "title": "러트닉, ‘삼성 지분 요구’ 보도 부인하며 김정관 장관 메시지 공개···“FT 기사 내려야”"
+        }
+      ]
+    },
+    {
+      "term": "임웅순",
+      "total": 8,
+      "sourceCount": 6,
+      "sources": [
+        "sbs",
+        "yna",
+        "donga",
         "khan",
         "kmib",
         "hani"
@@ -80,15 +218,95 @@
       "examples": [
         {
           "source": "sbs",
-          "title": "이 대통령, 다카이치 일 총리와 조우…\"한일 협력 확대에 손맞잡아\""
+          "title": "이 대통령, 임웅순 외교부장관 임명안 재가…한미정상회담 참석할 듯"
+        },
+        {
+          "source": "yna",
+          "title": "李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯"
+        },
+        {
+          "source": "yna",
+          "title": "[속보] 李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯"
+        }
+      ]
+    },
+    {
+      "term": "재가",
+      "total": 7,
+      "sourceCount": 6,
+      "sources": [
+        "sbs",
+        "yna",
+        "donga",
+        "khan",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "이 대통령, 임웅순 외교부장관 임명안 재가…한미정상회담 참석할 듯"
+        },
+        {
+          "source": "yna",
+          "title": "李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯"
+        },
+        {
+          "source": "yna",
+          "title": "[속보] 李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯"
+        }
+      ]
+    },
+    {
+      "term": "아시아나",
+      "total": 6,
+      "sourceCount": 6,
+      "sources": [
+        "yna",
+        "donga",
+        "khan",
+        "mk",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "아시아나 품은 '통합 대한항공' 오늘 날갯짓…항공산업 새 시대"
+        },
+        {
+          "source": "donga",
+          "title": "‘통합 대한항공’ 공식 출범…아시아나 품고 퍼스트무버 항공사 도약"
+        },
+        {
+          "source": "khan",
+          "title": "항공기 230대 ‘통합 대한항공’ 출범···아시아나 38년 비행 마침표"
+        }
+      ]
+    },
+    {
+      "term": "전작권",
+      "total": 11,
+      "sourceCount": 5,
+      "sources": [
+        "sbs",
+        "yna",
+        "donga",
+        "khan",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "합참의장 후보자 국회 인사청문회…전작권 전환 등 쟁점 전망"
         },
         {
           "source": "sbs",
-          "title": "이 대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청"
+          "title": "한미 국방 \"내년 초 SCM서 전작권 전환 목표연도 발표 등 논의 진전 기대\""
         },
         {
-          "source": "sbs",
-          "title": "[여담야담] 이 대통령 지지율 취임 후 첫 '20%대'…'인사·탄핵'에 '싸늘'"
+          "source": "yna",
+          "title": "합참의장 후보자 인사청문회…전작권 전환 등 쟁점 전망"
         }
       ]
     },
@@ -97,1140 +315,979 @@
       "total": 11,
       "sourceCount": 5,
       "sources": [
+        "sbs",
         "yna",
         "donga",
         "khan",
-        "kmib",
         "hani"
       ],
       "examples": [
         {
-          "source": "yna",
-          "title": "트럼프·시진핑 올해 네 번 만났지만…\"볼거리만 남고 성과없어\""
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 회담…'안보' 주요 의제"
         },
         {
-          "source": "yna",
-          "title": "[특징주] 중소 철강주, 트럼프 '알래스카 LNG' 재언급에 강세(종합)"
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 한미회담…골프는 안 할 듯"
         },
         {
-          "source": "yna",
-          "title": "트럼프 특급환대에도 할 말 다한 시진핑…G20무대 존재감 극대화"
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 한미회담…골프는 안 할 듯"
         }
       ]
     },
     {
-      "term": "반도체",
+      "term": "전환",
       "total": 9,
-      "sourceCount": 5,
-      "sources": [
-        "yna",
-        "donga",
-        "khan",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "호남 반도체 산단 '지을 수 있는 상황' 도달…입주협약 주목"
-        },
-        {
-          "source": "yna",
-          "title": "강광석 전남광주시의원 \"앰코 반도체 증설에 지역 노동자 배제\""
-        },
-        {
-          "source": "yna",
-          "title": "삼전닉스, 저가매수·미중 반도체 협력에 1%대 상승 마감(종합)"
-        }
-      ]
-    },
-    {
-      "term": "만에",
-      "total": 8,
-      "sourceCount": 5,
-      "sources": [
-        "yna",
-        "khan",
-        "mk",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "'증시 대기자금' 예탁금 10거래일 만에 다시 90조원 하회"
-        },
-        {
-          "source": "khan",
-          "title": "‘민주화 그림’ 그렸다고 국가보안법 유죄…전승일 감독 35년 만에 무죄"
-        },
-        {
-          "source": "khan",
-          "title": "새만금신공항 반대 천막농성 4년 10개월 만에 해제···“수라갯벌 지킬 것”"
-        }
-      ]
-    },
-    {
-      "term": "탄핵",
-      "total": 7,
       "sourceCount": 5,
       "sources": [
         "sbs",
         "yna",
         "donga",
         "khan",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "[여담야담] 이 대통령 지지율 취임 후 첫 '20%대'…'인사·탄핵'에 '싸늘'"
-        },
-        {
-          "source": "sbs",
-          "title": "국민의힘, '조희대 탄핵' 부당성 부각하며 대여 투쟁 총력"
-        },
-        {
-          "source": "sbs",
-          "title": "장동혁 \"조희대 탄핵, 정권 끌어내리는 트리거 될 것\""
-        }
-      ]
-    },
-    {
-      "term": "협력",
-      "total": 5,
-      "sourceCount": 5,
-      "sources": [
-        "sbs",
-        "yna",
-        "donga",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "이 대통령, 다카이치 일 총리와 조우…\"한일 협력 확대에 손맞잡아\""
-        },
-        {
-          "source": "yna",
-          "title": "李대통령 \"韓-페루 방산협력 진전 노력…잠수함 공동개발 협력\""
-        },
-        {
-          "source": "donga",
-          "title": "한중 저작권 교류 20주년… 상하이서 AI 시대 협력 방안 논의"
-        }
-      ]
-    },
-    {
-      "term": "고속도로",
-      "total": 10,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "khan",
-        "kmib",
         "hani"
       ],
       "examples": [
         {
-          "source": "yna",
-          "title": "대구권 고속도로 3곳 확장 반영…신공항 연결성 기대"
+          "source": "sbs",
+          "title": "합참의장 후보자 국회 인사청문회…전작권 전환 등 쟁점 전망"
         },
         {
-          "source": "yna",
-          "title": "송형곤 전남광주시의장 \"고흥-세종 고속도로, 공동대응 성과\""
+          "source": "sbs",
+          "title": "한미 국방 \"내년 초 SCM서 전작권 전환 목표연도 발표 등 논의 진전 기대\""
         },
         {
-          "source": "yna",
-          "title": "동서로 달리던 강원 고속도로, 남북으로 잇는다…'격자망' 첫발"
-        }
-      ]
-    },
-    {
-      "term": "부문",
-      "total": 9,
-      "sourceCount": 4,
-      "sources": [
-        "donga",
-        "khan",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "이강식 씨, 2026년 문학저널 문학대상 수필 부문 수상 [온라인 라운지]"
-        },
-        {
-          "source": "donga",
-          "title": "강서바른재활의학과의원, ‘2026 대한민국 존경받는 의료대상’ 관절 통증 치료 부문 대상 수상"
-        },
-        {
-          "source": "donga",
-          "title": "미라클여성의원, ‘2026 대한민국 존경받는 의료대상’ 난임 부문 대상 수상"
-        }
-      ]
-    },
-    {
-      "term": "개최",
-      "total": 8,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "donga",
-        "khan",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "강릉서 유엔관광기구 국제회의 개최…미래 관광정책 방향 논의"
-        },
-        {
-          "source": "yna",
-          "title": "[게시판] 국방부·강원도, 제1회 민관군 협력위원회 개최"
-        },
-        {
-          "source": "yna",
-          "title": "李정부 첫 검찰총장 후보 추린다…후보추천위 28일 개최"
+          "source": "sbs",
+          "title": "20%대 최저 지지율…'민생'으로 국면 전환 시도"
         }
       ]
     },
     {
       "term": "조희대",
-      "total": 7,
-      "sourceCount": 4,
-      "sources": [
-        "sbs",
-        "khan",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "국민의힘, '조희대 탄핵' 부당성 부각하며 대여 투쟁 총력"
-        },
-        {
-          "source": "sbs",
-          "title": "정점식 \"조희대 비상계엄 날 부작위 책임 물으려면 문형배도 똑같이\""
-        },
-        {
-          "source": "sbs",
-          "title": "장동혁 \"조희대 탄핵, 정권 끌어내리는 트리거 될 것\""
-        }
-      ]
-    },
-    {
-      "term": "우려",
-      "total": 7,
-      "sourceCount": 4,
-      "sources": [
-        "sbs",
-        "yna",
-        "khan",
-        "mk"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "고발됐는데 수사기관 지휘…이해충돌·신뢰 우려"
-        },
-        {
-          "source": "yna",
-          "title": "\"시진핑, 트럼프에 '日 신형 군국주의 우려' 뜻 전달한 듯\""
-        },
-        {
-          "source": "yna",
-          "title": "울산교육감 \"교부금법 시행령 개정, 보편적 교육복지 후퇴 우려\""
-        }
-      ]
-    },
-    {
-      "term": "현장",
-      "total": 7,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "donga",
-        "khan",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "[현장in] '포근한 날씨 야속해' 얼음 실종된 강원 겨울축제장"
-        },
-        {
-          "source": "yna",
-          "title": "전공노, AI 민원 대응 매뉴얼 촉구…\"현장 공무원 보호해야\""
-        },
-        {
-          "source": "yna",
-          "title": "한준호, 취임 이틀째 강원 현장 행보…대설·도로결빙 대응 점검"
-        }
-      ]
-    },
-    {
-      "term": "반영",
-      "total": 6,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "khan",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "대구권 고속도로 3곳 확장 반영…신공항 연결성 기대"
-        },
-        {
-          "source": "khan",
-          "title": "‘창원 도심 관통’ 첫 지하고속도로 신설 탄력···서마산~완암 9&#13214; 국가계획 반영"
-        },
-        {
-          "source": "khan",
-          "title": "“울산에서 경산까지 30분”···울산~경산 고속도로 등 국가계획 반영"
-        }
-      ]
-    },
-    {
-      "term": "신설",
-      "total": 6,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "khan",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "거창군, 키스트론과 311억 투자협약…제2공장 신설·50명 고용"
-        },
-        {
-          "source": "khan",
-          "title": "마을버스 한 대 없는 성북구 고지대 숙원 해결···노선 신설 확정[서울25]"
-        },
-        {
-          "source": "khan",
-          "title": "‘창원 도심 관통’ 첫 지하고속도로 신설 탄력···서마산~완암 9&#13214; 국가계획 반영"
-        }
-      ]
-    },
-    {
-      "term": "혐의",
-      "total": 5,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "donga",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "충북도교육청, 성매매 혐의 7급 공무원 직위해제"
-        },
-        {
-          "source": "donga",
-          "title": "현직 소방관 2명 미성년자 성폭행 혐의…“거부 안 했고 미성년 몰랐다”"
-        },
-        {
-          "source": "donga",
-          "title": "교제하던 고교생 감금·성범죄 혐의 30대 남성 수사"
-        }
-      ]
-    },
-    {
-      "term": "여성",
-      "total": 5,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "donga",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "제주 우도서 50대 여성 실종 사흘째 숨진 채 발견(종합)"
-        },
-        {
-          "source": "donga",
-          "title": "제주 우도서 실종된 50대 여성, 절벽 아래서 숨진 채 발견"
-        },
-        {
-          "source": "mk",
-          "title": "제주 우도서 실종된 50대 여성…사흘 만에 절벽 아래 숨진 채 발견"
-        }
-      ]
-    },
-    {
-      "term": "개월",
-      "total": 5,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "khan",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "중국, 美 국채 보유액 5개월 연속 감소…18년여만에 최저"
-        },
-        {
-          "source": "khan",
-          "title": "검찰총장후보추천위 28일 개최…‘17개월 공석’ 공소청 첫 수장 심사"
-        },
-        {
-          "source": "khan",
-          "title": "새만금신공항 반대 천막농성 4년 10개월 만에 해제···“수라갯벌 지킬 것”"
-        }
-      ]
-    },
-    {
-      "term": "사업",
-      "total": 5,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "donga",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "'대관람차 사업 특혜' 김철수 전 속초시장 2심도 무죄"
-        },
-        {
-          "source": "donga",
-          "title": "롯데·KAIST, 디자인센터 준공… 첨단기술·디자인 융합해 미래 사업 발굴"
-        },
-        {
-          "source": "kmib",
-          "title": "부산 도심 지하로 고속도로 뚫는다… 4조원 규모 사업 추진"
-        }
-      ]
-    },
-    {
-      "term": "으로",
-      "total": 4,
-      "sourceCount": 4,
-      "sources": [
-        "sbs",
-        "yna",
-        "donga",
-        "mk"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "[정치쇼] 김재섭 \"민주당, 대학생 시국선언이 '복붙'? 본인들도 '복붙'으로 독재 타도했나?\""
-        },
-        {
-          "source": "yna",
-          "title": "우아한형제들, '배민'으로 사명 변경…김범석 \"고객경험 단순화\""
-        },
-        {
-          "source": "donga",
-          "title": "우아한형제들, 내년부터 사명 ‘배민’으로 바꾼다"
-        }
-      ]
-    },
-    {
-      "term": "한준호",
-      "total": 4,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "donga",
-        "khan",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "한준호, 취임 이틀째 강원 현장 행보…대설·도로결빙 대응 점검"
-        },
-        {
-          "source": "donga",
-          "title": "한준호 이틀째 현장 행보…“결빙 사고, 예방 활동하면 충분히 막아”"
-        },
-        {
-          "source": "khan",
-          "title": "한준호 행안장관, 이틀 연속 ‘현장 행보’···서대문 주택 화재 인명구조 첫 긴급 지시도"
-        }
-      ]
-    },
-    {
-      "term": "사무총장",
-      "total": 4,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "khan",
-        "mk",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "유엔 65년만 '사무총장 대행'체제 가나…구테흐스 후임 불발위기"
-        },
-        {
-          "source": "khan",
-          "title": "선관위특검, 허철훈 전 중앙선관위 사무총장 17일 피의자 조사"
-        },
-        {
-          "source": "mk",
-          "title": "이태한 특검, 내일 허철훈 전 중앙선관위 사무총장 피의자 소환"
-        }
-      ]
-    },
-    {
-      "term": "년까지",
-      "total": 4,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "donga",
-        "khan",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "군산시 스마트도시계획, 국토부 승인…2030년까지 추진"
-        },
-        {
-          "source": "donga",
-          "title": "석탄발전 60기, 2040년까지 폐지…폐지지역엔 데이터센터·해상풍력 육성"
-        },
-        {
-          "source": "khan",
-          "title": "2040년까지 석탄발전 폐지…석탄 빈자리 ‘LNG’로 채우고 비상용 9기는 남긴다"
-        }
-      ]
-    },
-    {
-      "term": "시간",
-      "total": 4,
-      "sourceCount": 4,
-      "sources": [
-        "yna",
-        "khan",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "호남 첫 '365일 24시간 아이돌봄센터' 김제시에 개소"
-        },
-        {
-          "source": "khan",
-          "title": "대전서 대천해수욕장까지 ‘1시간’도 안 걸린다···4조원대 고속도로 건설 ‘청신호’"
-        },
-        {
-          "source": "mk",
-          "title": "최태원 “한국에 주어진 시간 5년뿐…지능을 생산·수출하는 국가돼야”"
-        }
-      ]
-    },
-    {
-      "term": "삼성전자",
-      "total": 4,
-      "sourceCount": 4,
-      "sources": [
-        "donga",
-        "khan",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "삼성전자, DX 임원 전원 연봉 12년만에 동결…“실적 부진 통감”"
-        },
-        {
-          "source": "khan",
-          "title": "삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”"
-        },
-        {
-          "source": "kmib",
-          "title": "삼성전자 ‘스마트폰·가전’ 부문 임원 전원 연봉 동결"
-        }
-      ]
-    },
-    {
-      "term": "임원",
-      "total": 4,
-      "sourceCount": 4,
-      "sources": [
-        "donga",
-        "khan",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "삼성전자, DX 임원 전원 연봉 12년만에 동결…“실적 부진 통감”"
-        },
-        {
-          "source": "khan",
-          "title": "삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”"
-        },
-        {
-          "source": "kmib",
-          "title": "삼성전자 ‘스마트폰·가전’ 부문 임원 전원 연봉 동결"
-        }
-      ]
-    },
-    {
-      "term": "연봉",
-      "total": 4,
-      "sourceCount": 4,
-      "sources": [
-        "donga",
-        "khan",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "삼성전자, DX 임원 전원 연봉 12년만에 동결…“실적 부진 통감”"
-        },
-        {
-          "source": "khan",
-          "title": "삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”"
-        },
-        {
-          "source": "kmib",
-          "title": "삼성전자 ‘스마트폰·가전’ 부문 임원 전원 연봉 동결"
-        }
-      ]
-    },
-    {
-      "term": "동결",
-      "total": 4,
-      "sourceCount": 4,
-      "sources": [
-        "donga",
-        "khan",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "삼성전자, DX 임원 전원 연봉 12년만에 동결…“실적 부진 통감”"
-        },
-        {
-          "source": "khan",
-          "title": "삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”"
-        },
-        {
-          "source": "kmib",
-          "title": "삼성전자 ‘스마트폰·가전’ 부문 임원 전원 연봉 동결"
-        }
-      ]
-    },
-    {
-      "term": "롯데",
-      "total": 4,
-      "sourceCount": 4,
-      "sources": [
-        "donga",
-        "khan",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "롯데·KAIST, 디자인센터 준공… 첨단기술·디자인 융합해 미래 사업 발굴"
-        },
-        {
-          "source": "khan",
-          "title": "롯데 신동빈회장 장남 신유열, 카이스트 찾아 기술·디자인 융합 강조"
-        },
-        {
-          "source": "mk",
-          "title": "“디자인 경영 가속”… 롯데, KAIST에 디자인센터 세웠다"
-        }
-      ]
-    },
-    {
-      "term": "디자인",
-      "total": 4,
-      "sourceCount": 4,
-      "sources": [
-        "donga",
-        "khan",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "롯데·KAIST, 디자인센터 준공… 첨단기술·디자인 융합해 미래 사업 발굴"
-        },
-        {
-          "source": "khan",
-          "title": "롯데 신동빈회장 장남 신유열, 카이스트 찾아 기술·디자인 융합 강조"
-        },
-        {
-          "source": "mk",
-          "title": "“디자인 경영 가속”… 롯데, KAIST에 디자인센터 세웠다"
-        }
-      ]
-    },
-    {
-      "term": "대상",
       "total": 9,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "donga",
-        "khan"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "[동정] 이형훈 복지차관, 지자체장 대상 자살예방 특강"
-        },
-        {
-          "source": "yna",
-          "title": "흥국화재, 흥국생명 대상 신종자본증권 600억 사모 발행"
-        },
-        {
-          "source": "donga",
-          "title": "강서바른재활의학과의원, ‘2026 대한민국 존경받는 의료대상’ 관절 통증 치료 부문 대상 수상"
-        }
-      ]
-    },
-    {
-      "term": "부산",
-      "total": 9,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "donga",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "부산 광안리 해수욕장·드론쇼, '올해의 관광지' 분야에 선정"
-        },
-        {
-          "source": "yna",
-          "title": "울산시의회, 부산·경남은행 합병 반대 결의안 채택"
-        },
-        {
-          "source": "yna",
-          "title": "올해 부산 해상 레저 사고 31건…절반은 '1인 물놀이객'"
-        }
-      ]
-    },
-    {
-      "term": "한은",
-      "total": 7,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "mk",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)"
-        },
-        {
-          "source": "yna",
-          "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\""
-        },
-        {
-          "source": "yna",
-          "title": "[속보] 한은 총재 \"한은 본점, 경제·금융 중심지에 있어야\""
-        }
-      ]
-    },
-    {
-      "term": "확대",
-      "total": 7,
-      "sourceCount": 3,
-      "sources": [
-        "donga",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "금융결제원, 어카운트인포 이용 대상 확대…만 14세 이상 청소년·외국인도 가능"
-        },
-        {
-          "source": "mk",
-          "title": "김민석 대표_청년주택 공급 확대 현장방문"
-        },
-        {
-          "source": "mk",
-          "title": "김민석 대표_청년주택 공급 확대 현장방문"
-        }
-      ]
-    },
-    {
-      "term": "울산",
-      "total": 6,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "khan",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "울산 남구, 옥동 어울림복합센터 기공식…2028년 6월 준공"
-        },
-        {
-          "source": "khan",
-          "title": "“울산에서 경산까지 30분”···울산~경산 고속도로 등 국가계획 반영"
-        },
-        {
-          "source": "kmib",
-          "title": "울산 남구, ‘옥동 어울림복합센터’⋯2028년 6월 준공 예정"
-        }
-      ]
-    },
-    {
-      "term": "선정",
-      "total": 6,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "부산 광안리 해수욕장·드론쇼, '올해의 관광지' 분야에 선정"
-        },
-        {
-          "source": "yna",
-          "title": "정선 나전역 카페 '한국관광의 별' 선정…문체부 장관상"
-        },
-        {
-          "source": "mk",
-          "title": "티즈(Teads), ‘스마트 TV 플랫폼 V’ 플래티넘 파트너 선정…글로벌 CTV 협력 강화"
-        }
-      ]
-    },
-    {
-      "term": "총재",
-      "total": 6,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "mk",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)"
-        },
-        {
-          "source": "yna",
-          "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\""
-        },
-        {
-          "source": "yna",
-          "title": "[속보] 한은 총재 \"한은 본점, 경제·금융 중심지에 있어야\""
-        }
-      ]
-    },
-    {
-      "term": "시진핑",
-      "total": 5,
-      "sourceCount": 3,
+      "sourceCount": 5,
       "sources": [
         "sbs",
         "yna",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "이 대통령, 시진핑 회동…'한반도 평화 노력' 당부"
-        },
-        {
-          "source": "yna",
-          "title": "트럼프·시진핑 올해 네 번 만났지만…\"볼거리만 남고 성과없어\""
-        },
-        {
-          "source": "yna",
-          "title": "\"시진핑, 트럼프에 '日 신형 군국주의 우려' 뜻 전달한 듯\""
-        }
-      ]
-    },
-    {
-      "term": "규모",
-      "total": 5,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "한국주강, 1천억 규모 단조용 잉곳 수주…작년 매출 2.5배"
-        },
-        {
-          "source": "yna",
-          "title": "인제군 내년 본예산 7천317억원 확정…역대 최대 규모"
-        },
-        {
-          "source": "kmib",
-          "title": "오는 2038년까지 울산과 경산을 연결하는 고속도로 건설 추진⋯3조3000억원 규모"
-        }
-      ]
-    },
-    {
-      "term": "한반도",
-      "total": 4,
-      "sourceCount": 3,
-      "sources": [
-        "sbs",
         "khan",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "시진핑과 16분 회담…\"한반도 평화 건설적 노력 당부\""
-        },
-        {
-          "source": "sbs",
-          "title": "이 대통령, 시진핑 회동…'한반도 평화 노력' 당부"
-        },
-        {
-          "source": "khan",
-          "title": "이 대통령, 시진핑과 16분간 회동…“지금이 한반도 정세 진전 이끌 적기”"
-        }
-      ]
-    },
-    {
-      "term": "호남",
-      "total": 4,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "khan",
-        "mk"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "호남 반도체 산단 '지을 수 있는 상황' 도달…입주협약 주목"
-        },
-        {
-          "source": "yna",
-          "title": "호남 첫 '365일 24시간 아이돌봄센터' 김제시에 개소"
-        },
-        {
-          "source": "khan",
-          "title": "‘호남 반도체 산단’ 1.7배 확대된다···광주 군 공항 주변도 포함"
-        }
-      ]
-    },
-    {
-      "term": "행보",
-      "total": 4,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "donga",
-        "khan"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "한준호, 취임 이틀째 강원 현장 행보…대설·도로결빙 대응 점검"
-        },
-        {
-          "source": "donga",
-          "title": "한준호 이틀째 현장 행보…“결빙 사고, 예방 활동하면 충분히 막아”"
-        },
-        {
-          "source": "khan",
-          "title": "한준호 행안장관, 이틀 연속 ‘현장 행보’···서대문 주택 화재 인명구조 첫 긴급 지시도"
-        }
-      ]
-    },
-    {
-      "term": "역대",
-      "total": 4,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
         "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "인제군 내년 본예산 7천317억원 확정…역대 최대 규모"
-        },
-        {
-          "source": "mk",
-          "title": "목표 4배 육박…부산진해경자청 외국인투자 역대 최대"
-        },
-        {
-          "source": "kmib",
-          "title": "석교상사 사랑나눔 골프대회, 역대 최다 3억4269만 원 기부"
-        }
-      ]
-    },
-    {
-      "term": "세종",
-      "total": 4,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "kmib",
         "hani"
       ],
       "examples": [
         {
-          "source": "yna",
-          "title": "송형곤 전남광주시의장 \"고흥-세종 고속도로, 공동대응 성과\""
+          "source": "sbs",
+          "title": "민주당, 오늘 '조희대 탄핵' 청년 민심 간담회…대학생 의견 청취"
         },
-        {
-          "source": "kmib",
-          "title": "완주~세종·광주~전주 등 고속도로 3개 신설 추진⋯전북 도로망에 12조원"
-        },
-        {
-          "source": "hani",
-          "title": "신현송 총재, 한은 ‘세종 이전설’에 “심장을 몸에서 분리하는 것”"
-        }
-      ]
-    },
-    {
-      "term": "무죄",
-      "total": 4,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "khan",
-        "kmib"
-      ],
-      "examples": [
         {
           "source": "yna",
-          "title": "'대관람차 사업 특혜' 김철수 전 속초시장 2심도 무죄"
+          "title": "'소추권 남용' 주장 저울질하는 조희대 측…헌재 인용 가능성은"
         },
         {
-          "source": "khan",
-          "title": "‘민주화 그림’ 그렸다고 국가보안법 유죄…전승일 감독 35년 만에 무죄"
-        },
-        {
-          "source": "khan",
-          "title": "[속보] ‘퇴직금 미지급’ 쿠팡 CFS 전현직 대표 1심 무죄"
+          "source": "yna",
+          "title": "국힘, 헌재 앞 현장최고위…張, 인천서 '조희대 탄핵' 규탄대회"
         }
       ]
     },
     {
       "term": "국힘",
+      "total": 8,
+      "sourceCount": 5,
+      "sources": [
+        "sbs",
+        "yna",
+        "donga",
+        "khan",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "표정 관리하는 국힘…\"숟가락 얹으면 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "표정 관리하는 국힘…\"숟가락 얹으면 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "\"대학가에 숟가락 얹으면 안돼\"…표정 관리하는 국힘"
+        }
+      ]
+    },
+    {
+      "term": "통합",
+      "total": 8,
+      "sourceCount": 5,
+      "sources": [
+        "yna",
+        "donga",
+        "khan",
+        "mk",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "통합 진에어도 출범 임박…LCC들, 몸집 키우고 서비스 차별 경쟁"
+        },
+        {
+          "source": "yna",
+          "title": "아시아나 품은 '통합 대한항공' 오늘 날갯짓…항공산업 새 시대"
+        },
+        {
+          "source": "donga",
+          "title": "‘통합 대한항공’ 공식 출범…아시아나 품고 퍼스트무버 항공사 도약"
+        }
+      ]
+    },
+    {
+      "term": "헌재",
+      "total": 8,
+      "sourceCount": 5,
+      "sources": [
+        "yna",
+        "donga",
+        "khan",
+        "mk",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "'소추권 남용' 주장 저울질하는 조희대 측…헌재 인용 가능성은"
+        },
+        {
+          "source": "yna",
+          "title": "국힘, 헌재 앞 현장최고위…張, 인천서 '조희대 탄핵' 규탄대회"
+        },
+        {
+          "source": "yna",
+          "title": "조희대 탄핵심판 논의 본격화…헌재, 전원재판부 평의 개최"
+        }
+      ]
+    },
+    {
+      "term": "지분",
+      "total": 8,
+      "sourceCount": 5,
+      "sources": [
+        "donga",
+        "khan",
+        "mk",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "donga",
+          "title": "FT “러트닉, 李에 삼성 지분 15% 요구” 靑 “사실 아냐”"
+        },
+        {
+          "source": "khan",
+          "title": "러트닉, ‘삼성 지분 요구’ 보도 부인하며 김정관 장관 메시지 공개···“FT 기사 내려야”"
+        },
+        {
+          "source": "mk",
+          "title": "러트닉 \"내가 삼성 지분 15% 요구? …  가짜뉴스 보도한 FT는 사과하라\""
+        }
+      ]
+    },
+    {
+      "term": "요구",
+      "total": 8,
+      "sourceCount": 5,
+      "sources": [
+        "donga",
+        "khan",
+        "mk",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "donga",
+          "title": "FT “러트닉, 李에 삼성 지분 15% 요구” 靑 “사실 아냐”"
+        },
+        {
+          "source": "khan",
+          "title": "러트닉, ‘삼성 지분 요구’ 보도 부인하며 김정관 장관 메시지 공개···“FT 기사 내려야”"
+        },
+        {
+          "source": "mk",
+          "title": "러트닉 \"내가 삼성 지분 15% 요구? …  가짜뉴스 보도한 FT는 사과하라\""
+        }
+      ]
+    },
+    {
+      "term": "한준호",
+      "total": 7,
+      "sourceCount": 5,
+      "sources": [
+        "sbs",
+        "yna",
+        "donga",
+        "mk",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "한준호 오늘 취임식…'신뢰 확보' 메시지 주목"
+        },
+        {
+          "source": "sbs",
+          "title": "\"싱가포르인 비하 장관 임명\"…한준호 임명에 외신도 '술렁'"
+        },
+        {
+          "source": "yna",
+          "title": "한준호, 오늘 취임식…조직 신뢰 확보 메시지 주목"
+        }
+      ]
+    },
+    {
+      "term": "페루",
+      "total": 7,
+      "sourceCount": 5,
+      "sources": [
+        "sbs",
+        "yna",
+        "donga",
+        "khan",
+        "mk"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "이 대통령, 리마 도착…페루 새 정부와 방산·AI 협력 논의"
+        },
+        {
+          "source": "sbs",
+          "title": "이 대통령 \"한·페루 방산협력 진전 노력…잠수함 공동개발 협력\""
+        },
+        {
+          "source": "yna",
+          "title": "한·페루, 스타트업 협력 강화…국장급 회의체 신설"
+        }
+      ]
+    },
+    {
+      "term": "임명안",
+      "total": 6,
+      "sourceCount": 5,
+      "sources": [
+        "sbs",
+        "yna",
+        "khan",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "이 대통령, 임웅순 외교부장관 임명안 재가…한미정상회담 참석할 듯"
+        },
+        {
+          "source": "yna",
+          "title": "李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯"
+        },
+        {
+          "source": "yna",
+          "title": "[속보] 李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯"
+        }
+      ]
+    },
+    {
+      "term": "청년",
+      "total": 5,
+      "sourceCount": 5,
+      "sources": [
+        "sbs",
+        "yna",
+        "donga",
+        "khan",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "민주당, 오늘 '조희대 탄핵' 청년 민심 간담회…대학생 의견 청취"
+        },
+        {
+          "source": "yna",
+          "title": "與, 오늘 '曺탄핵소추와 청년 민심' 간담회…대학생 의견 청취"
+        },
+        {
+          "source": "donga",
+          "title": "수출 호황에도 더 높아진 취업 문턱… 청년 고용률 31개월째 감소"
+        }
+      ]
+    },
+    {
+      "term": "장관",
+      "total": 7,
+      "sourceCount": 4,
+      "sources": [
+        "sbs",
+        "khan",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "\"싱가포르인 비하 장관 임명\"…한준호 임명에 외신도 '술렁'"
+        },
+        {
+          "source": "khan",
+          "title": "이 대통령, 페루 순방 중 임웅순 외교부 장관 임명안 재가···한·미 정상회담 배석"
+        },
+        {
+          "source": "khan",
+          "title": "러트닉, ‘삼성 지분 요구’ 보도 부인하며 김정관 장관 메시지 공개···“FT 기사 내려야”"
+        }
+      ]
+    },
+    {
+      "term": "반도체",
+      "total": 7,
+      "sourceCount": 4,
+      "sources": [
+        "yna",
+        "donga",
+        "mk",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[2026결산] 반도체 질주에 수출 1조달러…국민소득 4만달러 시대 열었다"
+        },
+        {
+          "source": "yna",
+          "title": "베선트 \"美기업, 中에 저사양 반도체 팔아 재투자하면 좋은 일\""
+        },
+        {
+          "source": "yna",
+          "title": "애플, 마이크론과 11.5조원 美반도체 동맹…5G 모뎀 메모리 공급"
+        }
+      ]
+    },
+    {
+      "term": "대한항공",
+      "total": 7,
+      "sourceCount": 4,
+      "sources": [
+        "yna",
+        "donga",
+        "khan",
+        "mk"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[일지] 대한항공-아시아나항공 최종 통합까지"
+        },
+        {
+          "source": "yna",
+          "title": "아시아나 품은 '통합 대한항공' 오늘 날갯짓…항공산업 새 시대"
+        },
+        {
+          "source": "donga",
+          "title": "‘통합 대한항공’ 공식 출범…아시아나 품고 퍼스트무버 항공사 도약"
+        }
+      ]
+    },
+    {
+      "term": "복붙",
+      "total": 6,
+      "sourceCount": 4,
+      "sources": [
+        "sbs",
+        "donga",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "'복붙' 발언 몸 낮춘 민주…\"훈계 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "'복붙' 발언 하루 만에 몸 낮춘 민주…\"훈계 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "'복붙' 발언 하루 만에…\"훈계하듯 안돼\" 사과한 민주당"
+        }
+      ]
+    },
+    {
+      "term": "추진",
+      "total": 5,
+      "sourceCount": 4,
+      "sources": [
+        "yna",
+        "khan",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "NBA 32개 팀 체제 가시화…라스베이거스와 시애틀에 창단 추진"
+        },
+        {
+          "source": "khan",
+          "title": "떠난 ‘푸루후’에 상실감 호소하는 시민들 “판다 외교 그만”…정부는 새 판다 임대 추진"
+        },
+        {
+          "source": "khan",
+          "title": "[단독]‘소년원 만기퇴원자 보호관찰’ 추진···법무부 “재범 방지” 법 개정 검토에 “과잉처분” 우려도"
+        }
+      ]
+    },
+    {
+      "term": "수출",
+      "total": 5,
+      "sourceCount": 4,
+      "sources": [
+        "yna",
+        "donga",
+        "khan",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[2026결산] 반도체 질주에 수출 1조달러…국민소득 4만달러 시대 열었다"
+        },
+        {
+          "source": "donga",
+          "title": "美中정상 2시간반 별도 만찬, 트럼프 “中에 반도체 더 수출 용의”"
+        },
+        {
+          "source": "donga",
+          "title": "수출 호황에도 더 높아진 취업 문턱… 청년 고용률 31개월째 감소"
+        }
+      ]
+    },
+    {
+      "term": "출범",
+      "total": 5,
+      "sourceCount": 4,
+      "sources": [
+        "yna",
+        "donga",
+        "khan",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "서초구, 민선9기 정책자문기구 '제2기 서초 미래위원회' 출범"
+        },
+        {
+          "source": "yna",
+          "title": "통합 진에어도 출범 임박…LCC들, 몸집 키우고 서비스 차별 경쟁"
+        },
+        {
+          "source": "donga",
+          "title": "‘통합 대한항공’ 공식 출범…아시아나 품고 퍼스트무버 항공사 도약"
+        }
+      ]
+    },
+    {
+      "term": "탄핵심판",
+      "total": 5,
+      "sourceCount": 4,
+      "sources": [
+        "yna",
+        "donga",
+        "khan",
+        "mk"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "조희대 탄핵심판 논의 본격화…헌재, 전원재판부 평의 개최"
+        },
+        {
+          "source": "donga",
+          "title": "헌재, 오늘 첫 평의서 탄핵심판 큰틀 논의… 증인 규모가 일정 좌우"
+        },
+        {
+          "source": "donga",
+          "title": "[오늘의 채널A]헌재, ‘曺 탄핵심판 논의’ 첫 전원부 평의"
+        }
+      ]
+    },
+    {
+      "term": "민심",
+      "total": 4,
+      "sourceCount": 4,
+      "sources": [
+        "sbs",
+        "yna",
+        "khan",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "민주당, 오늘 '조희대 탄핵' 청년 민심 간담회…대학생 의견 청취"
+        },
+        {
+          "source": "yna",
+          "title": "與, 오늘 '曺탄핵소추와 청년 민심' 간담회…대학생 의견 청취"
+        },
+        {
+          "source": "khan",
+          "title": "무서운 민심 이반…레임덕 문턱 왔다"
+        }
+      ]
+    },
+    {
+      "term": "리마",
+      "total": 4,
+      "sourceCount": 4,
+      "sources": [
+        "sbs",
+        "yna",
+        "donga",
+        "mk"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "이 대통령, 리마 도착…페루 새 정부와 방산·AI 협력 논의"
+        },
+        {
+          "source": "yna",
+          "title": "李대통령, 리마 도착…페루 新정부와 방산·AI 협력 논의"
+        },
+        {
+          "source": "donga",
+          "title": "李대통령 페루 리마 도착…17일 후지모리 대통령과 정상회담"
+        }
+      ]
+    },
+    {
+      "term": "도착",
+      "total": 4,
+      "sourceCount": 4,
+      "sources": [
+        "sbs",
+        "yna",
+        "donga",
+        "mk"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "이 대통령, 리마 도착…페루 새 정부와 방산·AI 협력 논의"
+        },
+        {
+          "source": "yna",
+          "title": "李대통령, 리마 도착…페루 新정부와 방산·AI 협력 논의"
+        },
+        {
+          "source": "donga",
+          "title": "李대통령 페루 리마 도착…17일 후지모리 대통령과 정상회담"
+        }
+      ]
+    },
+    {
+      "term": "정청래",
+      "total": 4,
+      "sourceCount": 4,
+      "sources": [
+        "sbs",
+        "mk",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "한동훈 \"정청래, 대법원장 탄핵이 민주당 분위기 일신용이라고 털어놔\""
+        },
+        {
+          "source": "mk",
+          "title": "정청래, 한준호 논란에 “미움받을 용기 없는 민주당”…뒤늦은 쓴소리"
+        },
+        {
+          "source": "kmib",
+          "title": "정청래 “曺 탄핵, 당 분위기 일신에 좋다는 생각”⋯“탄핵이 땔감인가” 반발"
+        }
+      ]
+    },
+    {
+      "term": "올해의",
+      "total": 4,
+      "sourceCount": 4,
+      "sources": [
+        "yna",
+        "donga",
+        "mk",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "셰플러, 5년 연속 PGA 투어 올해의 선수…우즈와 어깨 나란히"
+        },
+        {
+          "source": "donga",
+          "title": "NBA 뉴욕 우승 주역 브런슨, AP 선정 ‘올해의 남자 선수’"
+        },
+        {
+          "source": "mk",
+          "title": "이반석 갤럭시아SM 대표, 웰니버스 어워즈 ‘올해의 기업인 대상’ 수상"
+        }
+      ]
+    },
+    {
+      "term": "수상",
+      "total": 4,
+      "sourceCount": 4,
+      "sources": [
+        "yna",
+        "khan",
+        "mk",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "서울식물원, '2026 한국관광의 별' 무장애 관광지 분야 수상"
+        },
+        {
+          "source": "khan",
+          "title": "지하차도 침수 전 막고, 진입 전 알린다··서울시, 적극행정 경진대회 대통령상 수상"
+        },
+        {
+          "source": "mk",
+          "title": "이반석 갤럭시아SM 대표, 웰니버스 어워즈 ‘올해의 기업인 대상’ 수상"
+        }
+      ]
+    },
+    {
+      "term": "김정관",
+      "total": 4,
+      "sourceCount": 4,
+      "sources": [
+        "yna",
+        "khan",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "김정관 '삼성 지분요구' 보도 격분에…러트닉 \"FT 기사 내려야\""
+        },
+        {
+          "source": "khan",
+          "title": "러트닉, ‘삼성 지분 요구’ 보도 부인하며 김정관 장관 메시지 공개···“FT 기사 내려야”"
+        },
+        {
+          "source": "kmib",
+          "title": "발끈한 러트닉, 삼성 지분 요구 보도에 김정관 문자 공개하며 “충격적 가짜뉴스”"
+        }
+      ]
+    },
+    {
+      "term": "평의",
+      "total": 4,
+      "sourceCount": 4,
+      "sources": [
+        "yna",
+        "donga",
+        "khan",
+        "mk"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "조희대 탄핵심판 논의 본격화…헌재, 전원재판부 평의 개최"
+        },
+        {
+          "source": "donga",
+          "title": "[오늘의 채널A]헌재, ‘曺 탄핵심판 논의’ 첫 전원부 평의"
+        },
+        {
+          "source": "khan",
+          "title": "헌재, 17일 전원재판부 평의 “탄핵심판 진행 논의”"
+        }
+      ]
+    },
+    {
+      "term": "협력",
+      "total": 6,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "yna",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "이 대통령, 리마 도착…페루 새 정부와 방산·AI 협력 논의"
+        },
+        {
+          "source": "sbs",
+          "title": "이 대통령 \"한·페루 방산협력 진전 노력…잠수함 공동개발 협력\""
+        },
+        {
+          "source": "yna",
+          "title": "한·페루, 스타트업 협력 강화…국장급 회의체 신설"
+        }
+      ]
+    },
+    {
+      "term": "지지율",
+      "total": 5,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "khan",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "20%대 최저 지지율…여당 \"따끔한 질책\""
+        },
+        {
+          "source": "sbs",
+          "title": "20%대 최저 지지율…'민생'으로 국면 전환 시도"
+        },
+        {
+          "source": "sbs",
+          "title": "20%대 최저 지지율…'민생 정책'으로 국면 전환 시도"
+        }
+      ]
+    },
+    {
+      "term": "한미회담",
+      "total": 5,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "yna",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 한미회담…골프는 안 할 듯"
+        },
+        {
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 한미회담…골프는 안 할 듯"
+        },
+        {
+          "source": "yna",
+          "title": "李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯"
+        }
+      ]
+    },
+    {
+      "term": "참석할",
+      "total": 4,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "yna",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "이 대통령, 임웅순 외교부장관 임명안 재가…한미정상회담 참석할 듯"
+        },
+        {
+          "source": "yna",
+          "title": "李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯"
+        },
+        {
+          "source": "yna",
+          "title": "[속보] 李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯"
+        }
+      ]
+    },
+    {
+      "term": "다시",
+      "total": 4,
+      "sourceCount": 3,
+      "sources": [
+        "yna",
+        "khan",
+        "mk"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[2026결산] \"한국인 일상을 산다\"…방한객 2천만명이 다시 쓴 유통 지도"
+        },
+        {
+          "source": "khan",
+          "title": "“멀티버스는 역병”···길 잃은 마블, ‘로다주’에게 다시 운명을 걸다"
+        },
+        {
+          "source": "mk",
+          "title": "민희진·하이브, ‘주주간계약 해지’ 두고 다시 맞붙는다…오늘 항소심 첫 변론"
+        }
+      ]
+    },
+    {
+      "term": "외교장관",
       "total": 4,
       "sourceCount": 3,
       "sources": [
         "yna",
         "donga",
-        "khan"
+        "kmib"
       ],
       "examples": [
         {
           "source": "yna",
-          "title": "국힘, '曺탄핵 규탄' 보고대회·빗속서 장외 의총…여론전 박차(종합)"
+          "title": "李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯"
+        },
+        {
+          "source": "yna",
+          "title": "[속보] 李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯"
         },
         {
           "source": "donga",
-          "title": "與野 ‘탄핵 여론전’ 후끈…국힘 “거리홍보·서명운동 등 총동원”"
-        },
-        {
-          "source": "donga",
-          "title": "국힘 “김정은 카리스마 있다는 홍익표, 그야말로 정동영 시즌2”"
+          "title": "[속보]李, 임웅순 임명 재가…靑 “한미회담에 외교장관 참석해야”"
         }
       ]
     },
     {
-      "term": "바꾼다",
+      "term": "함께",
       "total": 4,
       "sourceCount": 3,
       "sources": [
-        "donga",
+        "yna",
         "mk",
         "kmib"
       ],
       "examples": [
         {
-          "source": "donga",
-          "title": "우아한형제들, 내년부터 사명 ‘배민’으로 바꾼다"
+          "source": "yna",
+          "title": "[신간] AI와 함께 한 1년의 실험…'로봇이 아닙니다'"
         },
         {
           "source": "mk",
-          "title": "우아한형제들, 16년 만에 사명 ‘배민’으로 바꾼다"
+          "title": "“마지막까지 함께 할 것”…트럼프에 퇴짜맞은 이 나라 대통령, 유럽은 환대"
         },
         {
-          "source": "kmib",
-          "title": "생활 속 불편 디자인으로 바꾼다⋯KAIST·롯데, 디자인 거점 설립"
+          "source": "mk",
+          "title": "“세상 떠날 때 관에 함께 넣고 싶은것은”…장근석이 밝힌 뜻밖의 물건"
         }
       ]
     },
     {
-      "term": "신현송",
+      "term": "대신",
+      "total": 4,
+      "sourceCount": 3,
+      "sources": [
+        "yna",
+        "donga",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "강제퇴거 대신 새 보금자리 해든집으로…서울시, 입주 1년 행사"
+        },
+        {
+          "source": "yna",
+          "title": "AI발 '조용한' 고용 충격…美 기업들, 해고 대신 채용문 닫는다"
+        },
+        {
+          "source": "donga",
+          "title": "[전문의 칼럼]술 한두 잔도 독… 올 송년회에선 술잔 대신 웃음 나누길"
+        }
+      ]
+    },
+    {
+      "term": "사망",
       "total": 4,
       "sourceCount": 3,
       "sources": [
         "donga",
-        "mk",
+        "khan",
+        "mk"
+      ],
+      "examples": [
+        {
+          "source": "donga",
+          "title": "이스라엘군, 시리아 유엔시설 오폭… 평화유지군 4명 사망"
+        },
+        {
+          "source": "donga",
+          "title": "샌프란시스코서 ‘한인 여성 총격 사망’ 항의 집회"
+        },
+        {
+          "source": "khan",
+          "title": "이스라엘군 포탄에 시리아 유엔시설 피격···네팔 평화유지군 2명 사망"
+        }
+      ]
+    },
+    {
+      "term": "정상회담",
+      "total": 4,
+      "sourceCount": 3,
+      "sources": [
+        "donga",
+        "khan",
         "hani"
       ],
       "examples": [
         {
           "source": "donga",
-          "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 반기"
+          "title": "李대통령 페루 리마 도착…17일 후지모리 대통령과 정상회담"
         },
         {
-          "source": "donga",
-          "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 정면 반기"
+          "source": "khan",
+          "title": "이 대통령, 페루 순방 중 임웅순 외교부 장관 임명안 재가···한·미 정상회담 배석"
         },
         {
-          "source": "mk",
-          "title": "신현송 “한은 지방 이전, 대내외 신뢰 훼손”…노조도 “졸속 행정” 반발"
+          "source": "khan",
+          "title": "19일 한·미 정상회담…전작권·핵잠·대미투자 등 의제로"
         }
       ]
     },
     {
-      "term": "대전",
+      "term": "집회",
+      "total": 4,
+      "sourceCount": 3,
+      "sources": [
+        "donga",
+        "khan",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "donga",
+          "title": "샌프란시스코서 ‘한인 여성 총격 사망’ 항의 집회"
+        },
+        {
+          "source": "donga",
+          "title": "한동훈 봉변 두고… 국힘 내부 ‘대학생 집회 참석’ 갑론을박"
+        },
+        {
+          "source": "khan",
+          "title": "국힘, ‘반탄 청년 집회’ 동참 고심…‘한동훈 봉변’ 놓고 계파 간 갈등도"
+        }
+      ]
+    },
+    {
+      "term": "시진핑",
       "total": 4,
       "sourceCount": 3,
       "sources": [
@@ -1241,44 +1298,236 @@
       "examples": [
         {
           "source": "donga",
-          "title": "대전 선화동 ‘선화3차 하늘채 그라운드’ 상가 199실 분양"
+          "title": "李 만난 시진핑 “역내 평화 선의의 노력 지속”"
         },
         {
           "source": "khan",
-          "title": "대전 고교 3학년 내년부터 석식비 지원···무상급식 단가도 인상"
+          "title": "트럼프·시진핑 만남 훈풍?···뉴욕증시, AI 반도체주 강세 보이며 일제히 상승"
         },
         {
-          "source": "kmib",
-          "title": "대전→서해안 40분대⋯정부 고속도로 건설계획에 반영"
+          "source": "khan",
+          "title": "시진핑 만난 이 대통령 “한반도 정세 진전의 적기”"
         }
       ]
     },
     {
-      "term": "인상",
-      "total": 4,
+      "term": "메시지",
+      "total": 3,
       "sourceCount": 3,
       "sources": [
-        "khan",
+        "sbs",
+        "yna",
+        "khan"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "한준호 오늘 취임식…'신뢰 확보' 메시지 주목"
+        },
+        {
+          "source": "yna",
+          "title": "한준호, 오늘 취임식…조직 신뢰 확보 메시지 주목"
+        },
+        {
+          "source": "khan",
+          "title": "러트닉, ‘삼성 지분 요구’ 보도 부인하며 김정관 장관 메시지 공개···“FT 기사 내려야”"
+        }
+      ]
+    },
+    {
+      "term": "후보자",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "yna",
+        "khan"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "합참의장 후보자 국회 인사청문회…전작권 전환 등 쟁점 전망"
+        },
+        {
+          "source": "yna",
+          "title": "합참의장 후보자 인사청문회…전작권 전환 등 쟁점 전망"
+        },
+        {
+          "source": "khan",
+          "title": "[반도 앨리스] 국민의힘의 고위 공직 후보자 ‘중풍’ 공세"
+        }
+      ]
+    },
+    {
+      "term": "대학생",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "yna",
+        "donga"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "민주당, 오늘 '조희대 탄핵' 청년 민심 간담회…대학생 의견 청취"
+        },
+        {
+          "source": "yna",
+          "title": "與, 오늘 '曺탄핵소추와 청년 민심' 간담회…대학생 의견 청취"
+        },
+        {
+          "source": "donga",
+          "title": "한동훈 봉변 두고… 국힘 내부 ‘대학생 집회 참석’ 갑론을박"
+        }
+      ]
+    },
+    {
+      "term": "지시",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
         "mk",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "김정은, 중요군수공업기업소 방문…\"내년 중요 과업 지시\""
+        },
+        {
+          "source": "mk",
+          "title": "하나의 지시, 세가지 결과…기업들 자존심 건 ‘모두의 AI’ 써보니"
+        },
+        {
+          "source": "kmib",
+          "title": "한준호 ‘중수청 지휘’ 논란…권익위 “보고·지시 없으면 회피 의무 없어“"
+        }
+      ]
+    },
+    {
+      "term": "정부와",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "yna",
+        "mk"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "이 대통령, 리마 도착…페루 새 정부와 방산·AI 협력 논의"
+        },
+        {
+          "source": "yna",
+          "title": "李대통령, 리마 도착…페루 新정부와 방산·AI 협력 논의"
+        },
+        {
+          "source": "mk",
+          "title": "李대통령, 페루 리마 도착…新정부와 방산·AI 협력으로 중남미 공략"
+        }
+      ]
+    },
+    {
+      "term": "방산",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "yna",
+        "mk"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "이 대통령, 리마 도착…페루 새 정부와 방산·AI 협력 논의"
+        },
+        {
+          "source": "yna",
+          "title": "李대통령, 리마 도착…페루 新정부와 방산·AI 협력 논의"
+        },
+        {
+          "source": "mk",
+          "title": "李대통령, 페루 리마 도착…新정부와 방산·AI 협력으로 중남미 공략"
+        }
+      ]
+    },
+    {
+      "term": "한미",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "donga",
         "hani"
       ],
       "examples": [
         {
-          "source": "khan",
-          "title": "대전 고교 3학년 내년부터 석식비 지원···무상급식 단가도 인상"
+          "source": "sbs",
+          "title": "한미 국방 \"내년 초 SCM서 전작권 전환 목표연도 발표 등 논의 진전 기대\""
         },
         {
-          "source": "mk",
-          "title": "“이젠 정말 버티기 힘들다”…미 금리 인상 충격에 강남·한강벨트 급매물 쏟아지나"
+          "source": "donga",
+          "title": "‘겨울 백악관’ 초청장… 한미, 마러라고 회담"
         },
         {
           "source": "hani",
-          "title": "사회복지시설 저연차 기본급 최대 7% 인상…돌봄종사자 자산형성 사업 신설"
+          "title": "한미 국방장관 “내년 초 전작권 전환 목표연도 발표 기대”"
         }
       ]
     },
     {
-      "term": "다카이치",
+      "term": "목표연도",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "khan",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "한미 국방 \"내년 초 SCM서 전작권 전환 목표연도 발표 등 논의 진전 기대\""
+        },
+        {
+          "source": "khan",
+          "title": "한·미 국방장관 “전작권 전환 목표연도 발표 논의 진전 등 내년 초 SCM 기대”"
+        },
+        {
+          "source": "hani",
+          "title": "한미 국방장관 “내년 초 전작권 전환 목표연도 발표 기대”"
+        }
+      ]
+    },
+    {
+      "term": "기대",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "khan",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "한미 국방 \"내년 초 SCM서 전작권 전환 목표연도 발표 등 논의 진전 기대\""
+        },
+        {
+          "source": "khan",
+          "title": "한·미 국방장관 “전작권 전환 목표연도 발표 논의 진전 등 내년 초 SCM 기대”"
+        },
+        {
+          "source": "hani",
+          "title": "한미 국방장관 “내년 초 전작권 전환 목표연도 발표 기대”"
+        }
+      ]
+    },
+    {
+      "term": "한동훈",
       "total": 3,
       "sourceCount": 3,
       "sources": [
@@ -1289,39 +1538,111 @@
       "examples": [
         {
           "source": "sbs",
-          "title": "이 대통령, 다카이치 일 총리와 조우…\"한일 협력 확대에 손맞잡아\""
+          "title": "한동훈 \"정청래, 대법원장 탄핵이 민주당 분위기 일신용이라고 털어놔\""
         },
         {
           "source": "donga",
-          "title": "다카이치, 트럼프 만나 ‘안보 강화’ 피력…시진핑과는 ‘90초 대화’뿐"
+          "title": "한동훈 봉변 두고… 국힘 내부 ‘대학생 집회 참석’ 갑론을박"
         },
         {
           "source": "khan",
-          "title": "G20서 시진핑에 이틀 연속 다가간 다카이치, 정상회담은 불발···일본선 홀대론도"
+          "title": "국힘, ‘반탄 청년 집회’ 동참 고심…‘한동훈 봉변’ 놓고 계파 간 갈등도"
         }
       ]
     },
     {
-      "term": "홍익표",
+      "term": "분위기",
       "total": 3,
       "sourceCount": 3,
       "sources": [
         "sbs",
-        "donga",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "한동훈 \"정청래, 대법원장 탄핵이 민주당 분위기 일신용이라고 털어놔\""
+        },
+        {
+          "source": "kmib",
+          "title": "정청래 “曺 탄핵, 당 분위기 일신에 좋다는 생각”⋯“탄핵이 땔감인가” 반발"
+        },
+        {
+          "source": "hani",
+          "title": "정청래 “조희대 탄핵 돼야…안돼도 당 분위기 일신에 좋겠다 생각”"
+        }
+      ]
+    },
+    {
+      "term": "아닌",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "khan",
         "kmib"
       ],
       "examples": [
         {
           "source": "sbs",
-          "title": "이 대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청"
+          "title": "\"지배자 아닌 동네 주민센터 역할 해야\"…이 대통령 당부에 재외공관 떠는 까닭 [취재파일]"
         },
         {
-          "source": "donga",
-          "title": "국힘 “김정은 카리스마 있다는 홍익표, 그야말로 정동영 시즌2”"
+          "source": "khan",
+          "title": "사회적 약자 아닌 ‘사회의 밀알’로…희망이음 2026 결산"
         },
         {
           "source": "kmib",
-          "title": "李 대통령, 임웅순·강금실·홍익표 청문보고서 송부 요청"
+          "title": "아름다운 퇴장, 선의 아닌 제도가 만든다"
+        }
+      ]
+    },
+    {
+      "term": "역할",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "sbs",
+        "khan",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "\"지배자 아닌 동네 주민센터 역할 해야\"…이 대통령 당부에 재외공관 떠는 까닭 [취재파일]"
+        },
+        {
+          "source": "khan",
+          "title": "“엔비디아 수출 허가에 거수기 역할 강요”···러트닉 청문회 앞두고 엔비디아 특혜 잇단 증언"
+        },
+        {
+          "source": "hani",
+          "title": "이 대통령, 시진핑과 16분 회동 “한반도 평화에 중국 역할 당부”"
+        }
+      ]
+    },
+    {
+      "term": "일자리",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "yna",
+        "khan",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "좁아진 취업문…신규채용 일자리 3년 새 70만개 줄었다"
+        },
+        {
+          "source": "khan",
+          "title": "[희망이음 함께하는 내일]“디지털 기술 활용해 노인 일자리 기회 확대 필요”"
+        },
+        {
+          "source": "hani",
+          "title": "중국차 시승한 독일 유튜버, 감탄하다 눈물…“사람들 일자리 잃겠네”"
         }
       ]
     },
@@ -1330,123 +1651,99 @@
       "total": 3,
       "sourceCount": 3,
       "sources": [
-        "sbs",
         "yna",
-        "khan"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "[여담야담] 이 대통령 지지율 취임 후 첫 '20%대'…'인사·탄핵'에 '싸늘'"
-        },
-        {
-          "source": "yna",
-          "title": "[인사] 경북 청도군"
-        },
-        {
-          "source": "khan",
-          "title": "오늘의 인사-문화체육관광부 외"
-        }
-      ]
-    },
-    {
-      "term": "발언",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "sbs",
         "kmib",
         "hani"
       ],
       "examples": [
         {
-          "source": "sbs",
-          "title": "청와대, 이 대통령 G20 발언 미실시에 \"입장 이미 충분히 개진\""
+          "source": "yna",
+          "title": "[인사] 성평등가족부"
         },
         {
           "source": "kmib",
-          "title": "G20 회의 서둘러 마친 트럼프…李대통령 발언 못해"
+          "title": "[인사] 문화체육관광부 外"
         },
         {
           "source": "hani",
-          "title": "트럼프, G20 회의 돌발 종료…이 대통령 발언 못 했다"
+          "title": "12월17일 인사"
         }
       ]
     },
     {
-      "term": "활동",
+      "term": "메가",
       "total": 3,
       "sourceCount": 3,
       "sources": [
-        "sbs",
-        "donga",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "이 대통령, EU 집행위원장에 \"한국 기업 순조로운 활동 지원 당부\""
-        },
-        {
-          "source": "donga",
-          "title": "KCC·한국미래환경협회, 부산 장선복지관 환경개선…“ESG 활동 지속추진”"
-        },
-        {
-          "source": "hani",
-          "title": "젠슨 황, ‘클라우드 AI 서버’ 승부수로 내년 1월 CES에서 활동 재개하나"
-        }
-      ]
-    },
-    {
-      "term": "미국서",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "sbs",
         "yna",
+        "donga",
         "mk"
       ],
       "examples": [
         {
-          "source": "sbs",
-          "title": "강신철 국방부장관, 미국서 CSIS 명예소장 만나 동맹현안 의견 교환"
+          "source": "yna",
+          "title": "[2026결산] 메가 프로젝트, 대한민국 산업지도를 바꾼다"
         },
         {
-          "source": "yna",
-          "title": "\"구글 AI, 10대 소녀에 부모와 관계 끊어라 권고\"…미국서 소송"
+          "source": "donga",
+          "title": "‘통합 대한항공’, 항공기 232대 갖춘 세계 14위 ‘메가 캐리어’ 첫발"
         },
         {
           "source": "mk",
-          "title": "“너, 부모랑 연 끊어” 10대 부추긴 구글 AI…미국서 소송 제기"
+          "title": "대한항공·아시아나 드디어 한 몸…매출 23조 ‘메가 캐리어’ 날갯짓"
         }
       ]
     },
     {
-      "term": "진전",
+      "term": "증시",
       "total": 3,
       "sourceCount": 3,
       "sources": [
-        "sbs",
         "yna",
-        "khan"
+        "donga",
+        "mk"
       ],
       "examples": [
         {
-          "source": "sbs",
-          "title": "이 대통령 \"한반도정세 진전 적기\"…시진핑에 '건설적 노력' 당부"
-        },
-        {
           "source": "yna",
-          "title": "李대통령 \"韓-페루 방산협력 진전 노력…잠수함 공동개발 협력\""
+          "title": "[2026결산] 천장 뚫은 증시, 롤러코스터 장세…환호와 공포의 한 해"
         },
         {
-          "source": "khan",
-          "title": "이 대통령, 시진핑과 16분간 회동…“지금이 한반도 정세 진전 이끌 적기”"
+          "source": "donga",
+          "title": "美 연준 부의장 “AI 투자 붐, 증시 급락·신용경색 촉발할 수도”"
+        },
+        {
+          "source": "mk",
+          "title": "“너무 떨어졌나” 반도체 반등에 모처럼 웃은 美증시 [월가월부]"
         }
       ]
     },
     {
-      "term": "유출",
+      "term": "시간",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "yna",
+        "donga",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "적은 시간 투자하고 큰돈?…온라인 부업 강의 광고 피해 잇따라"
+        },
+        {
+          "source": "donga",
+          "title": "직장인-프리랜서 등 81%가 업무에 AI 활용… 19%는 “시간 더 들어”"
+        },
+        {
+          "source": "kmib",
+          "title": "[내일을 열며] 기억을 점령당한 시간"
+        }
+      ]
+    },
+    {
+      "term": "기업",
       "total": 3,
       "sourceCount": 3,
       "sources": [
@@ -1457,140 +1754,68 @@
       "examples": [
         {
           "source": "yna",
-          "title": "'이직하며 영업비밀 유출' 前삼성바이오 직원, 2심서 형량 늘어(종합)"
+          "title": "베선트 \"美기업, 中에 저사양 반도체 팔아 재투자하면 좋은 일\""
         },
         {
           "source": "khan",
-          "title": "인천공항 자회사 2곳 연이어 해킹···“항공·여객 정보 유출 없어”"
+          "title": "대출금 못 갚은 ‘부실징후’ 기업 300개 넘었다"
         },
         {
           "source": "kmib",
-          "title": "대전 ‘온통대전’ 카드정보 유출 의심⋯대전시 “금융피해 확인 안돼”"
+          "title": "기업 역대급 실적이라는데⋯ 308곳은 구조조정 내몰렸다"
         }
       ]
     },
     {
-      "term": "실종된",
+      "term": "핵심",
       "total": 3,
       "sourceCount": 3,
       "sources": [
         "yna",
-        "donga",
-        "mk"
+        "kmib",
+        "hani"
       ],
       "examples": [
         {
           "source": "yna",
-          "title": "[현장in] '포근한 날씨 야속해' 얼음 실종된 강원 겨울축제장"
+          "title": "사우디 e스포츠재단 부대표 \"한국, e스포츠월드컵 생태계 핵심\""
         },
         {
-          "source": "donga",
-          "title": "제주 우도서 실종된 50대 여성, 절벽 아래서 숨진 채 발견"
+          "source": "kmib",
+          "title": "AI 대신 SI, 핵심 현안은 빠져⋯ ‘도럴 선언’ 빈손 평가"
         },
         {
-          "source": "mk",
-          "title": "제주 우도서 실종된 50대 여성…사흘 만에 절벽 아래 숨진 채 발견"
+          "source": "hani",
+          "title": "이 대통령·트럼프, 19일 마러라고서 정상회담…‘안보’ 핵심 의제로"
         }
       ]
     },
     {
-      "term": "준공",
+      "term": "확대",
       "total": 3,
       "sourceCount": 3,
       "sources": [
         "yna",
-        "donga",
+        "khan",
         "kmib"
       ],
       "examples": [
         {
           "source": "yna",
-          "title": "울산 남구, 옥동 어울림복합센터 기공식…2028년 6월 준공"
+          "title": "김정은, 이번엔 군수공장 현지지도…\"생산능력 부단히 확대\""
         },
         {
-          "source": "donga",
-          "title": "롯데·KAIST, 디자인센터 준공… 첨단기술·디자인 융합해 미래 사업 발굴"
+          "source": "khan",
+          "title": "[희망이음 함께하는 내일]“디지털 기술 활용해 노인 일자리 기회 확대 필요”"
         },
         {
           "source": "kmib",
-          "title": "울산 남구, ‘옥동 어울림복합센터’⋯2028년 6월 준공 예정"
+          "title": "미·중 반도체 협력⋯ “中 수출 확대 용의”"
         }
       ]
     },
     {
-      "term": "우아한형제들",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "donga",
-        "mk"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "우아한형제들, '배민'으로 사명 변경…김범석 \"고객경험 단순화\""
-        },
-        {
-          "source": "donga",
-          "title": "우아한형제들, 내년부터 사명 ‘배민’으로 바꾼다"
-        },
-        {
-          "source": "mk",
-          "title": "우아한형제들, 16년 만에 사명 ‘배민’으로 바꾼다"
-        }
-      ]
-    },
-    {
-      "term": "배민",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "donga",
-        "mk"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "우아한형제들, '배민'으로 사명 변경…김범석 \"고객경험 단순화\""
-        },
-        {
-          "source": "donga",
-          "title": "우아한형제들, 내년부터 사명 ‘배민’으로 바꾼다"
-        },
-        {
-          "source": "mk",
-          "title": "우아한형제들, 16년 만에 사명 ‘배민’으로 바꾼다"
-        }
-      ]
-    },
-    {
-      "term": "사명",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "donga",
-        "mk"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "우아한형제들, '배민'으로 사명 변경…김범석 \"고객경험 단순화\""
-        },
-        {
-          "source": "donga",
-          "title": "우아한형제들, 내년부터 사명 ‘배민’으로 바꾼다"
-        },
-        {
-          "source": "mk",
-          "title": "우아한형제들, 16년 만에 사명 ‘배민’으로 바꾼다"
-        }
-      ]
-    },
-    {
-      "term": "소송",
+      "term": "맞아",
       "total": 3,
       "sourceCount": 3,
       "sources": [
@@ -1601,44 +1826,20 @@
       "examples": [
         {
           "source": "yna",
-          "title": "\"구글 AI, 10대 소녀에 부모와 관계 끊어라 권고\"…미국서 소송"
+          "title": "밀양 벌목 현장서 40대 작업자 나무에 맞아 숨져"
         },
         {
           "source": "mk",
-          "title": "“너, 부모랑 연 끊어” 10대 부추긴 구글 AI…미국서 소송 제기"
+          "title": "MB, 조희대 탄핵·한준호 임명에 “국민 눈높이 안 맞아…보수 힘합쳐야”"
         },
         {
           "source": "kmib",
-          "title": "AI로 소송 대응해 대형 보험사 이겼다⋯변호사 대체 현실화"
+          "title": "대림절 맞아 목회자가 전하는 위로의 합창"
         }
       ]
     },
     {
-      "term": "올해의",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "부산 광안리 해수욕장·드론쇼, '올해의 관광지' 분야에 선정"
-        },
-        {
-          "source": "mk",
-          "title": "박보검, 작품 없이도 ‘올해의 배우’ 1위…2위 김지원·3위 김유정"
-        },
-        {
-          "source": "kmib",
-          "title": "2026 올해의 국민브랜드대상"
-        }
-      ]
-    },
-    {
-      "term": "조사",
+      "term": "여성",
       "total": 3,
       "sourceCount": 3,
       "sources": [
@@ -1649,111 +1850,207 @@
       "examples": [
         {
           "source": "yna",
-          "title": "[특징주] 공정위 담합·리베이트 의혹 조사 탓?…건설주 이틀째 약세(종합)"
+          "title": "광양서 주택화재로 20대 여성 숨져…전기장판 발화 추정"
         },
         {
           "source": "donga",
-          "title": "美의회 ‘AI반도체 中 우회 반입’ 조사 대상에 한국 포함"
+          "title": "샌프란시스코서 ‘한인 여성 총격 사망’ 항의 집회"
         },
         {
           "source": "khan",
-          "title": "선관위특검, 허철훈 전 중앙선관위 사무총장 17일 피의자 조사"
+          "title": "“세종 흉기난동, 여성혐오 맥락 읽어야”…되풀이되는 여성 살해, 경찰 ‘1호 여성대책관’의 진단"
         }
       ]
     },
     {
-      "term": "아파트",
+      "term": "최종",
       "total": 3,
       "sourceCount": 3,
       "sources": [
         "yna",
         "donga",
+        "khan"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[일지] 대한항공-아시아나항공 최종 통합까지"
+        },
+        {
+          "source": "donga",
+          "title": "최종 빌런 ‘닥터 둠’에 맞서, 엑스맨-토르 등 히어로 총출동"
+        },
+        {
+          "source": "khan",
+          "title": "경찰청 “수사 최종 책임은 인간에게…시민 기본권 보호 중심”"
+        }
+      ]
+    },
+    {
+      "term": "취업",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "yna",
+        "donga",
+        "khan"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "\"청년들, 일·생활 균형 보장되면 중소기업 취업 의향 높아져\""
+        },
+        {
+          "source": "donga",
+          "title": "수출 호황에도 더 높아진 취업 문턱… 청년 고용률 31개월째 감소"
+        },
+        {
+          "source": "khan",
+          "title": "50대는 “애들 취업 때까지 더 다녀야” 간절···20대는 “또 버려진 기분, 덜 뽑나” 불안"
+        }
+      ]
+    },
+    {
+      "term": "캐리어",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "yna",
+        "donga",
+        "mk"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "부산 외국인 관광객 95%, 중대형 캐리어…\"택시 짐칸 좁아\""
+        },
+        {
+          "source": "donga",
+          "title": "‘통합 대한항공’, 항공기 232대 갖춘 세계 14위 ‘메가 캐리어’ 첫발"
+        },
+        {
+          "source": "mk",
+          "title": "대한항공·아시아나 드디어 한 몸…매출 23조 ‘메가 캐리어’ 날갯짓"
+        }
+      ]
+    },
+    {
+      "term": "시장",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "yna",
+        "mk",
         "kmib"
       ],
       "examples": [
         {
           "source": "yna",
-          "title": "청담동 아파트, 경찰에 \"집회 막아달라\" 공문…배달노조는 반발(종합)"
+          "title": "건강관리 앱 시장, 대형 플랫폼 주춤하고 특화앱 약진"
         },
         {
-          "source": "donga",
-          "title": "지하에 데이터센터 들어선 日아파트 “수돗물 45도 온수만 나와”"
+          "source": "mk",
+          "title": "“중국 추격에 낸드 플래시 시장 이미 끝났다고?” … 절반만 진실인 이유"
         },
         {
           "source": "kmib",
-          "title": "‘배달 갈등’ 청담 아파트⋯경찰에 공문 보내 “집회 막아달라”"
+          "title": "남양주시 정책 연말정산 설문⋯시장 직통문자민원 1위"
         }
       ]
     },
     {
-      "term": "제주",
+      "term": "침수",
       "total": 3,
       "sourceCount": 3,
       "sources": [
         "yna",
-        "donga",
+        "khan",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "서울시 지하차도 침수 위험 사전 안내…적극행정 대통령상"
+        },
+        {
+          "source": "khan",
+          "title": "지하차도 침수 전 막고, 진입 전 알린다··서울시, 적극행정 경진대회 대통령상 수상"
+        },
+        {
+          "source": "kmib",
+          "title": "강남역 지하 50m 빗물터널, 도심 침수 막는다"
+        }
+      ]
+    },
+    {
+      "term": "전원재판부",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "yna",
+        "khan",
         "mk"
       ],
       "examples": [
         {
           "source": "yna",
-          "title": "제주 우도서 50대 여성 실종 사흘째 숨진 채 발견(종합)"
+          "title": "조희대 탄핵심판 논의 본격화…헌재, 전원재판부 평의 개최"
         },
         {
-          "source": "donga",
-          "title": "제주 우도서 실종된 50대 여성, 절벽 아래서 숨진 채 발견"
+          "source": "khan",
+          "title": "헌재, 17일 전원재판부 평의 “탄핵심판 진행 논의”"
         },
         {
           "source": "mk",
-          "title": "제주 우도서 실종된 50대 여성…사흘 만에 절벽 아래 숨진 채 발견"
+          "title": "조희대 탄핵심판 첫 시험대…헌재, 전원재판부 평의 개최"
         }
       ]
     },
     {
-      "term": "우도서",
+      "term": "사과",
       "total": 3,
       "sourceCount": 3,
       "sources": [
-        "yna",
         "donga",
-        "mk"
+        "kmib",
+        "hani"
       ],
       "examples": [
         {
-          "source": "yna",
-          "title": "제주 우도서 50대 여성 실종 사흘째 숨진 채 발견(종합)"
-        },
-        {
           "source": "donga",
-          "title": "제주 우도서 실종된 50대 여성, 절벽 아래서 숨진 채 발견"
+          "title": "日사찰음식에 “토할 것 같아” 조롱…스페인 프로 파델선수 결국 사과"
         },
         {
-          "source": "mk",
-          "title": "제주 우도서 실종된 50대 여성…사흘 만에 절벽 아래 숨진 채 발견"
+          "source": "kmib",
+          "title": "‘복붙 시국선언’이라던 與⋯ “청년 목소리 무겁게 듣지 못했다” 사과"
+        },
+        {
+          "source": "hani",
+          "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주"
         }
       ]
     },
     {
-      "term": "숨진",
+      "term": "투자",
       "total": 3,
       "sourceCount": 3,
       "sources": [
-        "yna",
         "donga",
-        "mk"
+        "mk",
+        "hani"
       ],
       "examples": [
         {
-          "source": "yna",
-          "title": "제주 우도서 50대 여성 실종 사흘째 숨진 채 발견(종합)"
-        },
-        {
           "source": "donga",
-          "title": "제주 우도서 실종된 50대 여성, 절벽 아래서 숨진 채 발견"
+          "title": "美 연준 부의장 “AI 투자 붐, 증시 급락·신용경색 촉발할 수도”"
         },
         {
           "source": "mk",
-          "title": "제주 우도서 실종된 50대 여성…사흘 만에 절벽 아래 숨진 채 발견"
+          "title": "TSMC, 美 텍사스에도 30조원 투자"
+        },
+        {
+          "source": "hani",
+          "title": "대미 투자, 짝사랑 아니라 주고받는 동맹이어야 [왜냐면]"
         }
       ]
     },
@@ -1762,426 +2059,212 @@
       "total": 3,
       "sourceCount": 3,
       "sources": [
-        "yna",
         "donga",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "donga",
+          "title": "美의회 “AI칩 中유출 조사”… 韓도 대상에"
+        },
+        {
+          "source": "kmib",
+          "title": "반도체 대립하던 미·중, ‘협력’ 급선회⋯ 美의회 제동 변수"
+        },
+        {
+          "source": "hani",
+          "title": "미 의회, 국방수권법 연내 처리 난망…주한미군·전작권 조항도 불확실"
+        }
+      ]
+    },
+    {
+      "term": "필요",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "donga",
+        "khan",
+        "mk"
+      ],
+      "examples": [
+        {
+          "source": "donga",
+          "title": "韓 “2028년 전작권 전환” 美 “추가 논의 필요”"
+        },
+        {
+          "source": "khan",
+          "title": "[희망이음 함께하는 내일]“디지털 기술 활용해 노인 일자리 기회 확대 필요”"
+        },
+        {
+          "source": "mk",
+          "title": "EU서 테슬라 자율주행 길 열렸지만…국토부 “중국산은 아직 검증 더 필요”"
+        }
+      ]
+    },
+    {
+      "term": "극우",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "donga",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "donga",
+          "title": "獨 극우 州총리 “이민자 추방 전담부서 만들것”"
+        },
+        {
+          "source": "kmib",
+          "title": "[데스크시각] 극우 방화벽 넘은 AfD 불길"
+        },
+        {
+          "source": "hani",
+          "title": "유럽 정치지형 흔드는 극우 파고…내년 각국 선거서 판가름"
+        }
+      ]
+    },
+    {
+      "term": "핵잠",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "donga",
+        "khan",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "donga",
+          "title": "李-트럼프 4번째 회담, 핵잠 등 의제… 북미대화 논의될 수도"
+        },
+        {
+          "source": "khan",
+          "title": "19일 한·미 정상회담…전작권·핵잠·대미투자 등 의제로"
+        },
+        {
+          "source": "hani",
+          "title": "전작권·핵잠·원자력 협정…이 대통령-트럼프, 안보협상 돌파구 열까"
+        }
+      ]
+    },
+    {
+      "term": "사의",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "donga",
+        "khan",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "donga",
+          "title": "“이런 법원 물려줄 수 있겠나”…사의 표명한 법원장의 한탄"
+        },
+        {
+          "source": "khan",
+          "title": "‘조희대 탄핵’ 이후 첫 법원장 사의…‘집단 사직’ 이어지나"
+        },
+        {
+          "source": "hani",
+          "title": "‘조희대 탄핵’ 정국 첫 법원장 사의…법관 ‘연쇄 사직’ 이어질까"
+        }
+      ]
+    },
+    {
+      "term": "디지털",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "donga",
+        "khan",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "donga",
+          "title": "‘디지털 유산 정리’ 커지는 관심… 폰 열어줄 업체 찾는 유족들"
+        },
+        {
+          "source": "khan",
+          "title": "[희망이음 함께하는 내일]“디지털 기술 활용해 노인 일자리 기회 확대 필요”"
+        },
+        {
+          "source": "kmib",
+          "title": "항만물류에서 디지털 자산까지… 부산 블록체인 산업의 진화"
+        }
+      ]
+    },
+    {
+      "term": "생각",
+      "total": 3,
+      "sourceCount": 3,
+      "sources": [
+        "mk",
+        "kmib",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "mk",
+          "title": "“한국이 美 기업을 차별하고 있습니다”…트럼프만의 생각 아니라는데"
+        },
+        {
+          "source": "kmib",
+          "title": "정청래 “曺 탄핵, 당 분위기 일신에 좋다는 생각”⋯“탄핵이 땔감인가” 반발"
+        },
+        {
+          "source": "hani",
+          "title": "정청래 “조희대 탄핵 돼야…안돼도 당 분위기 일신에 좋겠다 생각”"
+        }
+      ]
+    },
+    {
+      "term": "결산",
+      "total": 22,
+      "sourceCount": 2,
+      "sources": [
+        "yna",
         "khan"
       ],
       "examples": [
         {
           "source": "yna",
-          "title": "전남광주시·의회·교육청, 반도체클러스터 성공에 '합심'"
-        },
-        {
-          "source": "donga",
-          "title": "美의회 ‘AI반도체 中 우회 반입’ 조사 대상에 한국 포함"
-        },
-        {
-          "source": "khan",
-          "title": "“젠슨 황, 또 다른 외국인과 혼외 관계” 의회 청문회에서 시인"
-        }
-      ]
-    },
-    {
-      "term": "위협",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "khan",
-        "mk"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "인천지법 단독판사들 \"재판독립 위협 시도 결코 용납될 수 없어\""
-        },
-        {
-          "source": "khan",
-          "title": "민주콩고 무장단체 기승에 성폭력 피해 9개월간 9만건 보고···“수술실까지 들어와 위협”"
-        },
-        {
-          "source": "mk",
-          "title": "서해안서 재선충병 확산…천년고찰 수덕사도 위협"
-        }
-      ]
-    },
-    {
-      "term": "사고",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "donga",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "올해 부산 해상 레저 사고 31건…절반은 '1인 물놀이객'"
-        },
-        {
-          "source": "donga",
-          "title": "한준호 이틀째 현장 행보…“결빙 사고, 예방 활동하면 충분히 막아”"
-        },
-        {
-          "source": "hani",
-          "title": "금감원, ‘금융권 해킹 사고’에 전담 기구 꾸려…디지털 금융보안국 신설"
-        }
-      ]
-    },
-    {
-      "term": "완주",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "완주∼세종고속도로 등 전북 사통팔달 교통망 구축…12조원 투입"
-        },
-        {
-          "source": "kmib",
-          "title": "완주~세종·광주~전주 등 고속도로 3개 신설 추진⋯전북 도로망에 12조원"
-        },
-        {
-          "source": "hani",
-          "title": "완주∼세종 등 35개 고속도로 건설·확장…남북·동서축 잇는다"
-        }
-      ]
-    },
-    {
-      "term": "금감원",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "yna",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "금감원 노조위원장, 금융위 앞 1인 시위…\"직접 교섭 응해야\""
-        },
-        {
-          "source": "kmib",
-          "title": "금감원, 금융보안 전담국 신설한다⋯조직 개편 단행"
-        },
-        {
-          "source": "hani",
-          "title": "금감원, ‘금융권 해킹 사고’에 전담 기구 꾸려…디지털 금융보안국 신설"
-        }
-      ]
-    },
-    {
-      "term": "전원",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "donga",
-        "khan",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "삼성전자, DX 임원 전원 연봉 12년만에 동결…“실적 부진 통감”"
-        },
-        {
-          "source": "khan",
-          "title": "삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”"
-        },
-        {
-          "source": "kmib",
-          "title": "삼성전자 ‘스마트폰·가전’ 부문 임원 전원 연봉 동결"
-        }
-      ]
-    },
-    {
-      "term": "없는",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "donga",
-        "khan",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "잔상 없는 720Hz OLED…LG디스플레이, 게이밍 모니터 시장 공략"
-        },
-        {
-          "source": "khan",
-          "title": "마을버스 한 대 없는 성북구 고지대 숙원 해결···노선 신설 확정[서울25]"
-        },
-        {
-          "source": "hani",
-          "title": "서울에 ‘동네 거실’ 500곳…‘외로움 없는 도시’ 만든다"
-        }
-      ]
-    },
-    {
-      "term": "폐지",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "donga",
-        "khan",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "석탄발전 60기, 2040년까지 폐지…폐지지역엔 데이터센터·해상풍력 육성"
-        },
-        {
-          "source": "khan",
-          "title": "2040년까지 석탄발전 폐지…석탄 빈자리 ‘LNG’로 채우고 비상용 9기는 남긴다"
-        },
-        {
-          "source": "hani",
-          "title": "2040년 석탄발전소 60기 폐지… 안보전원 등 여지 남긴 로드맵"
-        }
-      ]
-    },
-    {
-      "term": "표명",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "khan",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "khan",
-          "title": "인천지법 단독판사, 대법원장 탄핵소추 우려 표명…18일엔 부장판사회의"
-        },
-        {
-          "source": "mk",
-          "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적” 공개 우려 표명"
-        },
-        {
-          "source": "kmib",
-          "title": "서울북부지방법원장 사의 표명⋯조희대 탄핵소추 이후 처음"
-        }
-      ]
-    },
-    {
-      "term": "만명",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "khan",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "khan",
-          "title": "김영훈 장관 “정년연장 대상 11만명…청년 채용 나라가 지원”"
-        },
-        {
-          "source": "mk",
-          "title": "11월 취업자 증가폭 10만명 밑돌아…청년고용률 31개월째 하락"
-        },
-        {
-          "source": "kmib",
-          "title": "4대 궁·종묘·왕릉 연간 관람객 2000만명 돌파"
-        }
-      ]
-    },
-    {
-      "term": "청년",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "khan",
-        "mk",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "khan",
-          "title": "김영훈 장관 “정년연장 대상 11만명…청년 채용 나라가 지원”"
-        },
-        {
-          "source": "mk",
-          "title": "하나금융, 청년 스타트업 431곳 키웠다…‘소셜벤처 유니버시티’"
-        },
-        {
-          "source": "kmib",
-          "title": "경주시, 대학·지역 기업과 청년 취업·정착 지원 맞손"
-        }
-      ]
-    },
-    {
-      "term": "젠슨",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "khan",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "khan",
-          "title": "“젠슨 황, 또 다른 외국인과 혼외 관계” 의회 청문회에서 시인"
-        },
-        {
-          "source": "kmib",
-          "title": "젠슨 황, 美의회서 불륜 추가 실토…“다른 외국 여성도 있었다”"
-        },
-        {
-          "source": "hani",
-          "title": "젠슨 황, ‘클라우드 AI 서버’ 승부수로 내년 1월 CES에서 활동 재개하나"
-        }
-      ]
-    },
-    {
-      "term": "허철훈",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "khan",
-        "mk",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "khan",
-          "title": "선관위특검, 허철훈 전 중앙선관위 사무총장 17일 피의자 조사"
-        },
-        {
-          "source": "mk",
-          "title": "이태한 특검, 내일 허철훈 전 중앙선관위 사무총장 피의자 소환"
-        },
-        {
-          "source": "hani",
-          "title": "선관위 특검, ‘공추비 부당 지급 의혹’ 허철훈 전 사무총장 17일 소환조사"
-        }
-      ]
-    },
-    {
-      "term": "건설",
-      "total": 3,
-      "sourceCount": 3,
-      "sources": [
-        "khan",
-        "kmib",
-        "hani"
-      ],
-      "examples": [
-        {
-          "source": "khan",
-          "title": "대전서 대천해수욕장까지 ‘1시간’도 안 걸린다···4조원대 고속도로 건설 ‘청신호’"
-        },
-        {
-          "source": "kmib",
-          "title": "오는 2038년까지 울산과 경산을 연결하는 고속도로 건설 추진⋯3조3000억원 규모"
-        },
-        {
-          "source": "hani",
-          "title": "완주∼세종 등 35개 고속도로 건설·확장…남북·동서축 잇는다"
-        }
-      ]
-    },
-    {
-      "term": "수상",
-      "total": 9,
-      "sourceCount": 2,
-      "sources": [
-        "donga",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "이강식 씨, 2026년 문학저널 문학대상 수필 부문 수상 [온라인 라운지]"
-        },
-        {
-          "source": "donga",
-          "title": "강서바른재활의학과의원, ‘2026 대한민국 존경받는 의료대상’ 관절 통증 치료 부문 대상 수상"
-        },
-        {
-          "source": "donga",
-          "title": "미라클여성의원, ‘2026 대한민국 존경받는 의료대상’ 난임 부문 대상 수상"
-        }
-      ]
-    },
-    {
-      "term": "코스닥",
-      "total": 6,
-      "sourceCount": 2,
-      "sources": [
-        "yna",
-        "mk"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)"
+          "title": "[2026결산] '왕사남'·'오디세이' 쌍천만…OTT 시대 극장의 저력"
         },
         {
           "source": "yna",
-          "title": "[표] 코스닥 외국인 순매수도 상위종목(16일)"
+          "title": "[2026결산] 이란전쟁부터 중간선거 패배까지…올해도 세계 뒤흔든 트럼프"
         },
         {
           "source": "yna",
-          "title": "[표] 코스닥 기관 순매수도 상위종목(16일)"
+          "title": "[2026결산] '폭염·폭우·산불' 반복되는 기후재난에 대책 마련 부심"
         }
       ]
     },
     {
-      "term": "이전",
-      "total": 6,
-      "sourceCount": 2,
-      "sources": [
-        "yna",
-        "mk"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)"
-        },
-        {
-          "source": "yna",
-          "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\""
-        },
-        {
-          "source": "yna",
-          "title": "전남광주시, '군공항 이전 합의' 후속 조치 논의"
-        }
-      ]
-    },
-    {
-      "term": "당부",
+      "term": "민주당",
       "total": 5,
       "sourceCount": 2,
       "sources": [
         "sbs",
-        "yna"
+        "mk"
       ],
       "examples": [
         {
           "source": "sbs",
-          "title": "이 대통령, EU 집행위원장에 \"한국 기업 순조로운 활동 지원 당부\""
+          "title": "민주당, 오늘 '조희대 탄핵' 청년 민심 간담회…대학생 의견 청취"
         },
         {
           "source": "sbs",
-          "title": "이 대통령 \"한반도정세 진전 적기\"…시진핑에 '건설적 노력' 당부"
+          "title": "'복붙' 발언 하루 만에…\"훈계하듯 안돼\" 사과한 민주당"
         },
         {
           "source": "sbs",
-          "title": "시진핑과 16분 회담…\"한반도 평화 건설적 노력 당부\""
+          "title": "금태섭 \"대법원장 탄핵이 민주당 단합 대회인가\""
         }
       ]
     },
@@ -2191,209 +2274,94 @@
       "sourceCount": 2,
       "sources": [
         "yna",
+        "khan"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "강원 5∼10㎜ 비…산지에는 최대 10㎝ 눈 예보"
+        },
+        {
+          "source": "yna",
+          "title": "강원 홍천평지에 대설주의보…화천 등 8곳 대설주의보 유지"
+        },
+        {
+          "source": "yna",
+          "title": "전국 흐리고 곳곳 비·눈…강원 산지에 최대 10㎝ 눈"
+        }
+      ]
+    },
+    {
+      "term": "발언",
+      "total": 4,
+      "sourceCount": 2,
+      "sources": [
+        "sbs",
         "hani"
       ],
       "examples": [
         {
-          "source": "yna",
-          "title": "[현장in] '포근한 날씨 야속해' 얼음 실종된 강원 겨울축제장"
+          "source": "sbs",
+          "title": "'복붙' 발언 몸 낮춘 민주…\"훈계 안 돼\""
         },
         {
-          "source": "yna",
-          "title": "한준호, 취임 이틀째 강원 현장 행보…대설·도로결빙 대응 점검"
+          "source": "sbs",
+          "title": "'복붙' 발언 하루 만에 몸 낮춘 민주…\"훈계 안 돼\""
         },
         {
-          "source": "yna",
-          "title": "강원 4년간 빙판길 낙상 신고 407건…소방 \"수칙 준수\" 당부"
+          "source": "sbs",
+          "title": "'복붙' 발언 하루 만에…\"훈계하듯 안돼\" 사과한 민주당"
         }
       ]
     },
     {
-      "term": "마감",
-      "total": 5,
-      "sourceCount": 2,
-      "sources": [
-        "yna",
-        "mk"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "삼전닉스, 저가매수·미중 반도체 협력에 1%대 상승 마감(종합)"
-        },
-        {
-          "source": "yna",
-          "title": "[특징주] 은행주, 장중 급락세 딛고 상승 마감(종합)"
-        },
-        {
-          "source": "mk",
-          "title": "‘반등 성공’ 코스피, 5000선 되찾고 마감…코스닥은 1%대 내려"
-        }
-      ]
-    },
-    {
-      "term": "코스피",
-      "total": 5,
-      "sourceCount": 2,
-      "sources": [
-        "yna",
-        "mk"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)"
-        },
-        {
-          "source": "yna",
-          "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락"
-        },
-        {
-          "source": "yna",
-          "title": "[코스피] 29.65p(0.59%) 오른 5,039.69(장종료)"
-        }
-      ]
-    },
-    {
-      "term": "추진",
-      "total": 5,
-      "sourceCount": 2,
-      "sources": [
-        "yna",
-        "kmib"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "광명시, 버스노선체계 단계별 개편 추진…\"교통 사각지대 해소\""
-        },
-        {
-          "source": "yna",
-          "title": "군산시 스마트도시계획, 국토부 승인…2030년까지 추진"
-        },
-        {
-          "source": "kmib",
-          "title": "완주~세종·광주~전주 등 고속도로 3개 신설 추진⋯전북 도로망에 12조원"
-        }
-      ]
-    },
-    {
-      "term": "지방",
-      "total": 5,
-      "sourceCount": 2,
-      "sources": [
-        "yna",
-        "mk"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)"
-        },
-        {
-          "source": "yna",
-          "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\""
-        },
-        {
-          "source": "yna",
-          "title": "[속보] 한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\""
-        }
-      ]
-    },
-    {
-      "term": "요청",
+      "term": "민주",
       "total": 4,
       "sourceCount": 2,
       "sources": [
         "sbs",
-        "kmib"
+        "hani"
       ],
       "examples": [
         {
           "source": "sbs",
-          "title": "이 대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청"
+          "title": "'복붙' 발언 몸 낮춘 민주…\"훈계 안 돼\""
         },
         {
           "source": "sbs",
-          "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속받아\""
+          "title": "'복붙' 발언 하루 만에 몸 낮춘 민주…\"훈계 안 돼\""
         },
         {
-          "source": "sbs",
-          "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속 받아\""
+          "source": "hani",
+          "title": "민주 “문재인 탈당 요구 집회 자제 요청”…무슨 일 있었길래 [정치BAR]"
         }
       ]
     },
     {
-      "term": "취임",
+      "term": "겨울",
       "total": 4,
       "sourceCount": 2,
       "sources": [
         "sbs",
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "[여담야담] 이 대통령 지지율 취임 후 첫 '20%대'…'인사·탄핵'에 '싸늘'"
-        },
-        {
-          "source": "sbs",
-          "title": "이 대통령, 19일 마이애미서 트럼프와 정상회담…취임 후 네번째"
-        },
-        {
-          "source": "yna",
-          "title": "'한국 축구 사령탑' 모레노 감독 입국…18일 취임 기자회견 준비"
-        }
-      ]
-    },
-    {
-      "term": "노력",
-      "total": 4,
-      "sourceCount": 2,
-      "sources": [
-        "sbs",
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "이 대통령 \"한반도정세 진전 적기\"…시진핑에 '건설적 노력' 당부"
-        },
-        {
-          "source": "sbs",
-          "title": "시진핑과 16분 회담…\"한반도 평화 건설적 노력 당부\""
-        },
-        {
-          "source": "sbs",
-          "title": "이 대통령, 시진핑 회동…'한반도 평화 노력' 당부"
-        }
-      ]
-    },
-    {
-      "term": "투입",
-      "total": 4,
-      "sourceCount": 2,
-      "sources": [
-        "yna",
         "donga"
       ],
       "examples": [
         {
-          "source": "yna",
-          "title": "강원랜드, 지역경제 활성화에 1억7천여만원 추가 투입"
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 회담…'안보' 주요 의제"
         },
         {
-          "source": "yna",
-          "title": "포항∼울릉 대형 여객선 2척 운항 중단…대체선 긴급 투입"
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 한미회담…골프는 안 할 듯"
         },
         {
-          "source": "yna",
-          "title": "완주∼세종고속도로 등 전북 사통팔달 교통망 구축…12조원 투입"
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 한미회담…골프는 안 할 듯"
         }
       ]
     },
     {
-      "term": "전북",
+      "term": "시대",
       "total": 4,
       "sourceCount": 2,
       "sources": [
@@ -2403,157 +2371,182 @@
       "examples": [
         {
           "source": "yna",
-          "title": "공모사업 따내고도…전북 지자체들 5년간 12건 중단·포기"
+          "title": "[2026결산] '왕사남'·'오디세이' 쌍천만…OTT 시대 극장의 저력"
         },
         {
           "source": "yna",
-          "title": "완주∼세종고속도로 등 전북 사통팔달 교통망 구축…12조원 투입"
+          "title": "[2026결산] 반도체 질주에 수출 1조달러…국민소득 4만달러 시대 열었다"
+        },
+        {
+          "source": "yna",
+          "title": "아시아나 품은 '통합 대한항공' 오늘 날갯짓…항공산업 새 시대"
+        }
+      ]
+    },
+    {
+      "term": "부산",
+      "total": 4,
+      "sourceCount": 2,
+      "sources": [
+        "yna",
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "부산·울산·경남 오전까지 곳곳 비…낮 기온 7~11도"
+        },
+        {
+          "source": "yna",
+          "title": "부산 외국인 관광객 95%, 중대형 캐리어…\"택시 짐칸 좁아\""
         },
         {
           "source": "kmib",
-          "title": "완주~세종·광주~전주 등 고속도로 3개 신설 추진⋯전북 도로망에 12조원"
+          "title": "항만물류에서 디지털 자산까지… 부산 블록체인 산업의 진화"
         }
       ]
     },
     {
-      "term": "년간",
+      "term": "서울시",
       "total": 4,
       "sourceCount": 2,
       "sources": [
         "yna",
-        "kmib"
+        "khan"
       ],
       "examples": [
         {
           "source": "yna",
-          "title": "공모사업 따내고도…전북 지자체들 5년간 12건 중단·포기"
+          "title": "서울시 지하차도 침수 위험 사전 안내…적극행정 대통령상"
         },
         {
           "source": "yna",
-          "title": "강원 4년간 빙판길 낙상 신고 407건…소방 \"수칙 준수\" 당부"
+          "title": "강제퇴거 대신 새 보금자리 해든집으로…서울시, 입주 1년 행사"
         },
         {
           "source": "yna",
-          "title": "티오리, 24년간 숨어있던 오라클 DB 보안 취약점 발견"
+          "title": "서울시 교통문화상 대상에 도로교통공단 서울지부 안전교육부"
         }
       ]
     },
     {
-      "term": "평가",
-      "total": 4,
+      "term": "여당",
+      "total": 3,
       "sourceCount": 2,
       "sources": [
-        "yna",
-        "kmib"
+        "sbs",
+        "khan"
       ],
       "examples": [
         {
-          "source": "yna",
-          "title": "재정사업 평가 따라 예산 감액 차등화…AI·복지사업 심화평가"
+          "source": "sbs",
+          "title": "20%대 최저 지지율…여당 \"따끔한 질책\""
         },
         {
-          "source": "yna",
-          "title": "전남광주시, 통합 후 첫 청렴도 평가 '낙제점'…대책 시급"
+          "source": "khan",
+          "title": "‘825조 예산·K보너스’로 국면전환 노리는 여당…당내에서도 “얄팍한 수” 비판"
         },
         {
-          "source": "kmib",
-          "title": "울산 북구, 장애인복지사업 평가 우수지자체 선정 보건복지부 장관상 수상"
+          "source": "khan",
+          "title": "바닥 뚫은 지지율 ‘홍보·언론’ 탓…여당 내서도 “망하는 길”"
         }
       ]
     },
     {
-      "term": "대외신인도에",
-      "total": 4,
+      "term": "회담",
+      "total": 3,
       "sourceCount": 2,
       "sources": [
-        "yna",
-        "mk"
+        "sbs",
+        "donga"
       ],
       "examples": [
         {
-          "source": "yna",
-          "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)"
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 회담…'안보' 주요 의제"
         },
         {
-          "source": "yna",
-          "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\""
+          "source": "donga",
+          "title": "‘겨울 백악관’ 초청장… 한미, 마러라고 회담"
         },
         {
-          "source": "yna",
-          "title": "[속보] 한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\""
+          "source": "donga",
+          "title": "李-트럼프 4번째 회담, 핵잠 등 의제… 북미대화 논의될 수도"
+        }
+      ]
+    },
+    {
+      "term": "진전",
+      "total": 3,
+      "sourceCount": 2,
+      "sources": [
+        "sbs",
+        "khan"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "한미 국방 \"내년 초 SCM서 전작권 전환 목표연도 발표 등 논의 진전 기대\""
+        },
+        {
+          "source": "sbs",
+          "title": "이 대통령 \"한·페루 방산협력 진전 노력…잠수함 공동개발 협력\""
+        },
+        {
+          "source": "khan",
+          "title": "한·미 국방장관 “전작권 전환 목표연도 발표 논의 진전 등 내년 초 SCM 기대”"
+        }
+      ]
+    },
+    {
+      "term": "하루",
+      "total": 3,
+      "sourceCount": 2,
+      "sources": [
+        "sbs",
+        "hani"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "'복붙' 발언 하루 만에 몸 낮춘 민주…\"훈계 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "'복붙' 발언 하루 만에…\"훈계하듯 안돼\" 사과한 민주당"
+        },
+        {
+          "source": "hani",
+          "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주"
         }
       ]
     }
   ],
   "singleSourceTop": [
     {
-      "term": "대한민국",
-      "total": 5,
+      "term": "포토",
+      "total": 6,
       "sourceCount": 1,
       "sources": [
-        "donga"
+        "kmib"
       ],
       "examples": [
         {
-          "source": "donga",
-          "title": "강서바른재활의학과의원, ‘2026 대한민국 존경받는 의료대상’ 관절 통증 치료 부문 대상 수상"
+          "source": "kmib",
+          "title": "[포토] 12월에 핀 벚꽃"
         },
         {
-          "source": "donga",
-          "title": "미라클여성의원, ‘2026 대한민국 존경받는 의료대상’ 난임 부문 대상 수상"
+          "source": "kmib",
+          "title": "[포토] 이마트 33주년 ‘삼삼초월 고객감사제’"
         },
         {
-          "source": "donga",
-          "title": "이지브레인 강남본원, ‘2026 대한민국 존경받는 의료대상’ 뇌자극술 전문 부문 대상 수상"
+          "source": "kmib",
+          "title": "[포토] 레트로 디자인 블루투스 턴테이블"
         }
       ]
     },
     {
-      "term": "존경받는",
-      "total": 5,
-      "sourceCount": 1,
-      "sources": [
-        "donga"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "강서바른재활의학과의원, ‘2026 대한민국 존경받는 의료대상’ 관절 통증 치료 부문 대상 수상"
-        },
-        {
-          "source": "donga",
-          "title": "미라클여성의원, ‘2026 대한민국 존경받는 의료대상’ 난임 부문 대상 수상"
-        },
-        {
-          "source": "donga",
-          "title": "이지브레인 강남본원, ‘2026 대한민국 존경받는 의료대상’ 뇌자극술 전문 부문 대상 수상"
-        }
-      ]
-    },
-    {
-      "term": "의료대상",
-      "total": 5,
-      "sourceCount": 1,
-      "sources": [
-        "donga"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "강서바른재활의학과의원, ‘2026 대한민국 존경받는 의료대상’ 관절 통증 치료 부문 대상 수상"
-        },
-        {
-          "source": "donga",
-          "title": "미라클여성의원, ‘2026 대한민국 존경받는 의료대상’ 난임 부문 대상 수상"
-        },
-        {
-          "source": "donga",
-          "title": "이지브레인 강남본원, ‘2026 대한민국 존경받는 의료대상’ 뇌자극술 전문 부문 대상 수상"
-        }
-      ]
-    },
-    {
-      "term": "순매수도",
+      "term": "오전까지",
       "total": 4,
       "sourceCount": 1,
       "sources": [
@@ -2562,42 +2555,20 @@
       "examples": [
         {
           "source": "yna",
-          "title": "[표] 코스닥 외국인 순매수도 상위종목(16일)"
+          "title": "전북 흐리고 오전까지 비…낮 기온 6∼8도"
         },
         {
           "source": "yna",
-          "title": "[표] 코스닥 기관 순매수도 상위종목(16일)"
+          "title": "부산·울산·경남 오전까지 곳곳 비…낮 기온 7~11도"
         },
         {
           "source": "yna",
-          "title": "[표] 거래소 외국인 순매수도 상위종목(16일)"
+          "title": "충북 흐리고 오전까지 비 또는 눈…강풍 주의"
         }
       ]
     },
     {
-      "term": "상위종목",
-      "total": 4,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "[표] 코스닥 외국인 순매수도 상위종목(16일)"
-        },
-        {
-          "source": "yna",
-          "title": "[표] 코스닥 기관 순매수도 상위종목(16일)"
-        },
-        {
-          "source": "yna",
-          "title": "[표] 거래소 외국인 순매수도 상위종목(16일)"
-        }
-      ]
-    },
-    {
-      "term": "여담야담",
+      "term": "표정",
       "total": 3,
       "sourceCount": 1,
       "sources": [
@@ -2606,20 +2577,108 @@
       "examples": [
         {
           "source": "sbs",
-          "title": "[여담야담] '빅텐트' 대신 '각개전투'?…'반등 기회' 잡을까"
+          "title": "표정 관리하는 국힘…\"숟가락 얹으면 안 돼\""
         },
         {
           "source": "sbs",
-          "title": "[여담야담] '화들짝' 놀란 민주당…\"청년세대 어쩌나\" 고심"
+          "title": "표정 관리하는 국힘…\"숟가락 얹으면 안 돼\""
         },
         {
           "source": "sbs",
-          "title": "[여담야담] 이 대통령 지지율 취임 후 첫 '20%대'…'인사·탄핵'에 '싸늘'"
+          "title": "\"대학가에 숟가락 얹으면 안돼\"…표정 관리하는 국힘"
         }
       ]
     },
     {
-      "term": "게시판",
+      "term": "관리하는",
+      "total": 3,
+      "sourceCount": 1,
+      "sources": [
+        "sbs"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "표정 관리하는 국힘…\"숟가락 얹으면 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "표정 관리하는 국힘…\"숟가락 얹으면 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "\"대학가에 숟가락 얹으면 안돼\"…표정 관리하는 국힘"
+        }
+      ]
+    },
+    {
+      "term": "숟가락",
+      "total": 3,
+      "sourceCount": 1,
+      "sources": [
+        "sbs"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "표정 관리하는 국힘…\"숟가락 얹으면 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "표정 관리하는 국힘…\"숟가락 얹으면 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "\"대학가에 숟가락 얹으면 안돼\"…표정 관리하는 국힘"
+        }
+      ]
+    },
+    {
+      "term": "얹으면",
+      "total": 3,
+      "sourceCount": 1,
+      "sources": [
+        "sbs"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "표정 관리하는 국힘…\"숟가락 얹으면 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "표정 관리하는 국힘…\"숟가락 얹으면 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "\"대학가에 숟가락 얹으면 안돼\"…표정 관리하는 국힘"
+        }
+      ]
+    },
+    {
+      "term": "궁전",
+      "total": 3,
+      "sourceCount": 1,
+      "sources": [
+        "sbs"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 회담…'안보' 주요 의제"
+        },
+        {
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 한미회담…골프는 안 할 듯"
+        },
+        {
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 한미회담…골프는 안 할 듯"
+        }
+      ]
+    },
+    {
+      "term": "연합뉴스",
       "total": 3,
       "sourceCount": 1,
       "sources": [
@@ -2628,20 +2687,20 @@
       "examples": [
         {
           "source": "yna",
-          "title": "[게시판] 주택건설협회, 에너지 취약계층에 8천600만원 상당 지원"
+          "title": "[연합뉴스 이 시각 헤드라인] - 07:30"
         },
         {
           "source": "yna",
-          "title": "[게시판] 국방부·강원도, 제1회 민관군 협력위원회 개최"
+          "title": "[2026결산] 연합뉴스 선정 10대 국제뉴스"
         },
         {
           "source": "yna",
-          "title": "[게시판] '성장·인컴에 투자'…미래운용, 은행권 상대 투자전략 세미나"
+          "title": "[2026결산] 연합뉴스 선정 10대 국내뉴스"
         }
       ]
     },
     {
-      "term": "승인",
+      "term": "숨져",
       "total": 3,
       "sourceCount": 1,
       "sources": [
@@ -2650,20 +2709,20 @@
       "examples": [
         {
           "source": "yna",
-          "title": "FDA, 혈액 암검사 사상 첫 승인…\"채혈 한번에 100종 선별\""
+          "title": "남양주 건설자재 야적장서 파이프에 깔린 50대 작업자 숨져"
         },
         {
           "source": "yna",
-          "title": "군산시 스마트도시계획, 국토부 승인…2030년까지 추진"
+          "title": "밀양 벌목 현장서 40대 작업자 나무에 맞아 숨져"
         },
         {
           "source": "yna",
-          "title": "노원구, 상계주공1단지 재건축 조합설립추진위 승인"
+          "title": "광양서 주택화재로 20대 여성 숨져…전기장판 발화 추정"
         }
       ]
     },
     {
-      "term": "특징주",
+      "term": "흐리고",
       "total": 3,
       "sourceCount": 1,
       "sources": [
@@ -2672,20 +2731,20 @@
       "examples": [
         {
           "source": "yna",
-          "title": "[특징주] 중소 철강주, 트럼프 '알래스카 LNG' 재언급에 강세(종합)"
+          "title": "전북 흐리고 오전까지 비…낮 기온 6∼8도"
         },
         {
           "source": "yna",
-          "title": "[특징주] 은행주, 장중 급락세 딛고 상승 마감(종합)"
+          "title": "충북 흐리고 오전까지 비 또는 눈…강풍 주의"
         },
         {
           "source": "yna",
-          "title": "[특징주] 공정위 담합·리베이트 의혹 조사 탓?…건설주 이틀째 약세(종합)"
+          "title": "전국 흐리고 곳곳 비·눈…강원 산지에 최대 10㎝ 눈"
         }
       ]
     },
     {
-      "term": "전남광주시",
+      "term": "유조선",
       "total": 3,
       "sourceCount": 1,
       "sources": [
@@ -2694,709 +2753,21 @@
       "examples": [
         {
           "source": "yna",
-          "title": "전남광주시·의회·교육청, 반도체클러스터 성공에 '합심'"
+          "title": "유조선 피격 호르무즈서 이라크·지부티까지…원유수출은 '견조'"
         },
         {
           "source": "yna",
-          "title": "전남광주시, 통합 후 첫 청렴도 평가 '낙제점'…대책 시급"
+          "title": "국제유가, 美 원유재고 감소·중동 유조선 피격에 3% 안팎 급등"
         },
         {
           "source": "yna",
-          "title": "전남광주시, '군공항 이전 합의' 후속 조치 논의"
+          "title": "지부티 인근 아덴만서 유조선 피격후 침몰…\"선원 4명 실종\"(종합)"
         }
       ]
     },
     {
-      "term": "크리스마스",
+      "term": "희망이음",
       "total": 3,
-      "sourceCount": 1,
-      "sources": [
-        "donga"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "사비로 ‘산타 버스’ 꾸민 기사님들…강남 달리는 ‘움직이는 크리스마스 선물’"
-        },
-        {
-          "source": "donga",
-          "title": "크리스마스 마켓 ‘비밀의 성탄역 2026’, 18~20일 문화역서울284서 개최"
-        },
-        {
-          "source": "donga",
-          "title": "크리스마스 100일 전부터 연애운 찾았다…AI 사주에 드러난 속마음 [트렌디깅]"
-        }
-      ]
-    },
-    {
-      "term": "총리와",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "sbs"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "이 대통령, 다카이치 일 총리와 조우…\"한일 협력 확대에 손맞잡아\""
-        },
-        {
-          "source": "sbs",
-          "title": "이 대통령, 영국 총리와 첫 정상회담…\"FTA 개선 협정 조속히 발효\""
-        }
-      ]
-    },
-    {
-      "term": "정상회담",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "sbs"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "이 대통령, 19일 마이애미서 트럼프와 정상회담…취임 후 네번째"
-        },
-        {
-          "source": "sbs",
-          "title": "이 대통령, 영국 총리와 첫 정상회담…\"FTA 개선 협정 조속히 발효\""
-        }
-      ]
-    },
-    {
-      "term": "청와대",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "sbs"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "청와대, 이 대통령 G20 발언 미실시에 \"입장 이미 충분히 개진\""
-        },
-        {
-          "source": "sbs",
-          "title": "김혜경 여사 명품 루머에…청와대 \"성수동 수제화·남대문 팔찌\""
-        }
-      ]
-    },
-    {
-      "term": "멕시코에",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "sbs"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속받아\""
-        },
-        {
-          "source": "sbs",
-          "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속 받아\""
-        }
-      ]
-    },
-    {
-      "term": "화장품",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "sbs"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속받아\""
-        },
-        {
-          "source": "sbs",
-          "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속 받아\""
-        }
-      ]
-    },
-    {
-      "term": "관세",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "sbs"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속받아\""
-        },
-        {
-          "source": "sbs",
-          "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속 받아\""
-        }
-      ]
-    },
-    {
-      "term": "면제",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "sbs"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속받아\""
-        },
-        {
-          "source": "sbs",
-          "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속 받아\""
-        }
-      ]
-    },
-    {
-      "term": "흔쾌히",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "sbs"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속받아\""
-        },
-        {
-          "source": "sbs",
-          "title": "이 대통령 \"멕시코에 한국 화장품 관세 면제 요청…흔쾌히 약속 받아\""
-        }
-      ]
-    },
-    {
-      "term": "건설적",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "sbs"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "이 대통령 \"한반도정세 진전 적기\"…시진핑에 '건설적 노력' 당부"
-        },
-        {
-          "source": "sbs",
-          "title": "시진핑과 16분 회담…\"한반도 평화 건설적 노력 당부\""
-        }
-      ]
-    },
-    {
-      "term": "평화",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "sbs"
-      ],
-      "examples": [
-        {
-          "source": "sbs",
-          "title": "시진핑과 16분 회담…\"한반도 평화 건설적 노력 당부\""
-        },
-        {
-          "source": "sbs",
-          "title": "이 대통령, 시진핑 회동…'한반도 평화 노력' 당부"
-        }
-      ]
-    },
-    {
-      "term": "포근한",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "[청주소식] '포근한 날씨' 청주 썰매장 2곳 개장 연기"
-        },
-        {
-          "source": "yna",
-          "title": "[현장in] '포근한 날씨 야속해' 얼음 실종된 강원 겨울축제장"
-        }
-      ]
-    },
-    {
-      "term": "날씨",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "[청주소식] '포근한 날씨' 청주 썰매장 2곳 개장 연기"
-        },
-        {
-          "source": "yna",
-          "title": "[현장in] '포근한 날씨 야속해' 얼음 실종된 강원 겨울축제장"
-        }
-      ]
-    },
-    {
-      "term": "직원",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "'이직하며 영업비밀 유출' 前삼성바이오 직원, 2심서 형량 늘어(종합)"
-        },
-        {
-          "source": "yna",
-          "title": "농진청, 농촌현장 난제 해결 직원 18명 특별포상"
-        }
-      ]
-    },
-    {
-      "term": "영상",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "[영상] 기수 돌리지 않고 후방 표적 공격…튀르키예 유도탄 시험 성공"
-        },
-        {
-          "source": "yna",
-          "title": "[영상] 20대 주민 담배 피우다 실화?…서대문구 빌라 화재로 7명 부상"
-        }
-      ]
-    },
-    {
-      "term": "중단",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "공모사업 따내고도…전북 지자체들 5년간 12건 중단·포기"
-        },
-        {
-          "source": "yna",
-          "title": "포항∼울릉 대형 여객선 2척 운항 중단…대체선 긴급 투입"
-        }
-      ]
-    },
-    {
-      "term": "공무원",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "충북도교육청, 성매매 혐의 7급 공무원 직위해제"
-        },
-        {
-          "source": "yna",
-          "title": "전공노, AI 민원 대응 매뉴얼 촉구…\"현장 공무원 보호해야\""
-        }
-      ]
-    },
-    {
-      "term": "국토부",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "세종시, 국토부 국가간선도로망 발표 '환영'…\"교통허브 도약\""
-        },
-        {
-          "source": "yna",
-          "title": "군산시 스마트도시계획, 국토부 승인…2030년까지 추진"
-        }
-      ]
-    },
-    {
-      "term": "포항",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "K리그1 포항 새 단장에 김영완 전력강화실장"
-        },
-        {
-          "source": "yna",
-          "title": "포항∼울릉 대형 여객선 2척 운항 중단…대체선 긴급 투입"
-        }
-      ]
-    },
-    {
-      "term": "간신히",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)"
-        },
-        {
-          "source": "yna",
-          "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락"
-        }
-      ]
-    },
-    {
-      "term": "반등해",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)"
-        },
-        {
-          "source": "yna",
-          "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락"
-        }
-      ]
-    },
-    {
-      "term": "사수",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)"
-        },
-        {
-          "source": "yna",
-          "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락"
-        }
-      ]
-    },
-    {
-      "term": "기관",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "[표] 코스닥 기관 순매수도 상위종목(16일)"
-        },
-        {
-          "source": "yna",
-          "title": "[표] 거래소 기관 순매수도 상위종목(16일)"
-        }
-      ]
-    },
-    {
-      "term": "거래소",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "[표] 거래소 외국인 순매수도 상위종목(16일)"
-        },
-        {
-          "source": "yna",
-          "title": "[표] 거래소 기관 순매수도 상위종목(16일)"
-        }
-      ]
-    },
-    {
-      "term": "달러",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라"
-        },
-        {
-          "source": "yna",
-          "title": "[외환] 원/달러 환율 5.6원 오른 1,350.0원(15:30 기준가)"
-        }
-      ]
-    },
-    {
-      "term": "환율",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라"
-        },
-        {
-          "source": "yna",
-          "title": "[외환] 원/달러 환율 5.6원 오른 1,350.0원(15:30 기준가)"
-        }
-      ]
-    },
-    {
-      "term": "무대",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "트럼프 특급환대에도 할 말 다한 시진핑…G20무대 존재감 극대화"
-        },
-        {
-          "source": "yna",
-          "title": "2032 브리즈번서도 정식종목…9회 연속 올림픽 무대 서는 태권도"
-        }
-      ]
-    },
-    {
-      "term": "후속",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "\"대전샛 후속 위성 개발해야\"…대전시장, 우주기업인들과 간담회"
-        },
-        {
-          "source": "yna",
-          "title": "전남광주시, '군공항 이전 합의' 후속 조치 논의"
-        }
-      ]
-    },
-    {
-      "term": "기준가",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "외국환시세(12월16일·15:30 기준가)"
-        },
-        {
-          "source": "yna",
-          "title": "[외환] 원/달러 환율 5.6원 오른 1,350.0원(15:30 기준가)"
-        }
-      ]
-    },
-    {
-      "term": "장종료",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "[코스닥] 8.00p(1.08%) 내린 732.52(장종료)"
-        },
-        {
-          "source": "yna",
-          "title": "[코스피] 29.65p(0.59%) 오른 5,039.69(장종료)"
-        }
-      ]
-    },
-    {
-      "term": "오른",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "[외환] 원/달러 환율 5.6원 오른 1,350.0원(15:30 기준가)"
-        },
-        {
-          "source": "yna",
-          "title": "[코스피] 29.65p(0.59%) 오른 5,039.69(장종료)"
-        }
-      ]
-    },
-    {
-      "term": "직접",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "yna"
-      ],
-      "examples": [
-        {
-          "source": "yna",
-          "title": "국민이 직접 데이터활용 서비스 설계…내년 '마이데이터 리빙랩'"
-        },
-        {
-          "source": "yna",
-          "title": "금감원 노조위원장, 금융위 앞 1인 시위…\"직접 교섭 응해야\""
-        }
-      ]
-    },
-    {
-      "term": "한은은",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "donga"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 반기"
-        },
-        {
-          "source": "donga",
-          "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 정면 반기"
-        }
-      ]
-    },
-    {
-      "term": "행정기관",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "donga"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 반기"
-        },
-        {
-          "source": "donga",
-          "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 정면 반기"
-        }
-      ]
-    },
-    {
-      "term": "아니다",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "donga"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 반기"
-        },
-        {
-          "source": "donga",
-          "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 정면 반기"
-        }
-      ]
-    },
-    {
-      "term": "지방이전설에",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "donga"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 반기"
-        },
-        {
-          "source": "donga",
-          "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 정면 반기"
-        }
-      ]
-    },
-    {
-      "term": "반기",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "donga"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 반기"
-        },
-        {
-          "source": "donga",
-          "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 정면 반기"
-        }
-      ]
-    },
-    {
-      "term": "관절",
-      "total": 2,
-      "sourceCount": 1,
-      "sources": [
-        "donga"
-      ],
-      "examples": [
-        {
-          "source": "donga",
-          "title": "강서바른재활의학과의원, ‘2026 대한민국 존경받는 의료대상’ 관절 통증 치료 부문 대상 수상"
-        },
-        {
-          "source": "donga",
-          "title": "판교정형외과의원, ‘2026 대한민국 존경받는 의료대상’ 관절 보존 치료 부문 대상 수상"
-        }
-      ]
-    },
-    {
-      "term": "이틀",
-      "total": 2,
       "sourceCount": 1,
       "sources": [
         "khan"
@@ -3404,11 +2775,181 @@
       "examples": [
         {
           "source": "khan",
-          "title": "한준호 행안장관, 이틀 연속 ‘현장 행보’···서대문 주택 화재 인명구조 첫 긴급 지시도"
+          "title": "사회적 약자 아닌 ‘사회의 밀알’로…희망이음 2026 결산"
         },
         {
           "source": "khan",
-          "title": "G20서 시진핑에 이틀 연속 다가간 다카이치, 정상회담은 불발···일본선 홀대론도"
+          "title": "[희망이음 함께하는 내일]“이주배경 청소년 성인기 자립 위해 ‘역량 강화’ 지원해야”"
+        },
+        {
+          "source": "khan",
+          "title": "[희망이음 함께하는 내일]“디지털 기술 활용해 노인 일자리 기회 확대 필요”"
+        }
+      ]
+    },
+    {
+      "term": "목소리",
+      "total": 3,
+      "sourceCount": 1,
+      "sources": [
+        "kmib"
+      ],
+      "examples": [
+        {
+          "source": "kmib",
+          "title": "“헌정질서 파괴”⋯ ‘탄핵 규탄’ 목소리 키운 국힘 단체장"
+        },
+        {
+          "source": "kmib",
+          "title": "‘복붙 시국선언’이라던 與⋯ “청년 목소리 무겁게 듣지 못했다” 사과"
+        },
+        {
+          "source": "kmib",
+          "title": "“G20인가 G2인가”⋯ 목소리 세진 시진핑"
+        }
+      ]
+    },
+    {
+      "term": "방문",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "sbs"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "김정은, 중요군수공업기업소 방문…\"내년 중요 과업 지시\""
+        },
+        {
+          "source": "sbs",
+          "title": "이 대통령, G20 계기 방미 마치고 페루로 출발…1박 2일 공식 방문"
+        }
+      ]
+    },
+    {
+      "term": "낮춘",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "sbs"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "'복붙' 발언 몸 낮춘 민주…\"훈계 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "'복붙' 발언 하루 만에 몸 낮춘 민주…\"훈계 안 돼\""
+        }
+      ]
+    },
+    {
+      "term": "훈계",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "sbs"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "'복붙' 발언 몸 낮춘 민주…\"훈계 안 돼\""
+        },
+        {
+          "source": "sbs",
+          "title": "'복붙' 발언 하루 만에 몸 낮춘 민주…\"훈계 안 돼\""
+        }
+      ]
+    },
+    {
+      "term": "골프는",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "sbs"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 한미회담…골프는 안 할 듯"
+        },
+        {
+          "source": "sbs",
+          "title": "트럼프 '겨울 궁전'서 한미회담…골프는 안 할 듯"
+        }
+      ]
+    },
+    {
+      "term": "민생",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "sbs"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "20%대 최저 지지율…'민생'으로 국면 전환 시도"
+        },
+        {
+          "source": "sbs",
+          "title": "20%대 최저 지지율…'민생 정책'으로 국면 전환 시도"
+        }
+      ]
+    },
+    {
+      "term": "으로",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "sbs"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "20%대 최저 지지율…'민생'으로 국면 전환 시도"
+        },
+        {
+          "source": "sbs",
+          "title": "20%대 최저 지지율…'민생 정책'으로 국면 전환 시도"
+        }
+      ]
+    },
+    {
+      "term": "국면",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "sbs"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "20%대 최저 지지율…'민생'으로 국면 전환 시도"
+        },
+        {
+          "source": "sbs",
+          "title": "20%대 최저 지지율…'민생 정책'으로 국면 전환 시도"
+        }
+      ]
+    },
+    {
+      "term": "안돼",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "sbs"
+      ],
+      "examples": [
+        {
+          "source": "sbs",
+          "title": "\"대학가에 숟가락 얹으면 안돼\"…표정 관리하는 국힘"
+        },
+        {
+          "source": "sbs",
+          "title": "'복붙' 발언 하루 만에…\"훈계하듯 안돼\" 사과한 민주당"
         }
       ]
     },
@@ -3417,16 +2958,520 @@
       "total": 2,
       "sourceCount": 1,
       "sources": [
-        "khan"
+        "sbs"
       ],
       "examples": [
         {
-          "source": "khan",
-          "title": "인천지법 단독판사, 대법원장 탄핵소추 우려 표명…18일엔 부장판사회의"
+          "source": "sbs",
+          "title": "금태섭 \"대법원장 탄핵이 민주당 단합 대회인가\""
         },
         {
-          "source": "khan",
-          "title": "춘천지법 오늘 판사회의···대법원장 탄핵소추 관련 논의 전망"
+          "source": "sbs",
+          "title": "한동훈 \"정청래, 대법원장 탄핵이 민주당 분위기 일신용이라고 털어놔\""
+        }
+      ]
+    },
+    {
+      "term": "입건",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "송도서 음주운전하다 교통섬 울타리 들이받은 40대 입건"
+        },
+        {
+          "source": "yna",
+          "title": "기초단체장 선거법 위반 수사정보 유출 혐의로 현직 총경 입건"
+        }
+      ]
+    },
+    {
+      "term": "신간",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[신간] 광기·폭력에도 꺾이지 않는 앎의 의지…'흑의 단계'"
+        },
+        {
+          "source": "yna",
+          "title": "[신간] AI와 함께 한 1년의 실험…'로봇이 아닙니다'"
+        }
+      ]
+    },
+    {
+      "term": "말말말",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[2026결산] 말말말 : 국제"
+        },
+        {
+          "source": "yna",
+          "title": "[2026결산] 말말말 : 국내"
+        }
+      ]
+    },
+    {
+      "term": "국제",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[2026결산] 말말말 : 국제"
+        },
+        {
+          "source": "yna",
+          "title": "[2026결산] 화제의 인물 : 국제"
+        }
+      ]
+    },
+    {
+      "term": "국내",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[2026결산] 말말말 : 국내"
+        },
+        {
+          "source": "yna",
+          "title": "[2026결산] 화제의 인물 : 국내"
+        }
+      ]
+    },
+    {
+      "term": "화제의",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[2026결산] 화제의 인물 : 국제"
+        },
+        {
+          "source": "yna",
+          "title": "[2026결산] 화제의 인물 : 국내"
+        }
+      ]
+    },
+    {
+      "term": "인물",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[2026결산] 화제의 인물 : 국제"
+        },
+        {
+          "source": "yna",
+          "title": "[2026결산] 화제의 인물 : 국내"
+        }
+      ]
+    },
+    {
+      "term": "강세에",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑(종합)"
+        },
+        {
+          "source": "yna",
+          "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑"
+        }
+      ]
+    },
+    {
+      "term": "나스닥",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑(종합)"
+        },
+        {
+          "source": "yna",
+          "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑"
+        }
+      ]
+    },
+    {
+      "term": "도입",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "구글, 아동 AI강제적용 1.4조원 벌금…학교·부모 차단기능 도입"
+        },
+        {
+          "source": "yna",
+          "title": "광역 저상버스 도입·휠체어 탑승 택시 지원…교통약자 이동권↑"
+        }
+      ]
+    },
+    {
+      "term": "한국산",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "한국산 자동차 부품, EU산 인정 '빨간불'…車업계 타격 우려(종합)"
+        },
+        {
+          "source": "yna",
+          "title": "한국산 자동차 부품, EU산 인정 '빨간불'"
+        }
+      ]
+    },
+    {
+      "term": "자동차",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "한국산 자동차 부품, EU산 인정 '빨간불'…車업계 타격 우려(종합)"
+        },
+        {
+          "source": "yna",
+          "title": "한국산 자동차 부품, EU산 인정 '빨간불'"
+        }
+      ]
+    },
+    {
+      "term": "부품",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "한국산 자동차 부품, EU산 인정 '빨간불'…車업계 타격 우려(종합)"
+        },
+        {
+          "source": "yna",
+          "title": "한국산 자동차 부품, EU산 인정 '빨간불'"
+        }
+      ]
+    },
+    {
+      "term": "인정",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "한국산 자동차 부품, EU산 인정 '빨간불'…車업계 타격 우려(종합)"
+        },
+        {
+          "source": "yna",
+          "title": "한국산 자동차 부품, EU산 인정 '빨간불'"
+        }
+      ]
+    },
+    {
+      "term": "빨간불",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "한국산 자동차 부품, EU산 인정 '빨간불'…車업계 타격 우려(종합)"
+        },
+        {
+          "source": "yna",
+          "title": "한국산 자동차 부품, EU산 인정 '빨간불'"
+        }
+      ]
+    },
+    {
+      "term": "애플",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "美기술주, 마이크론-애플 계약·中 협력설에 급등"
+        },
+        {
+          "source": "yna",
+          "title": "애플, 마이크론과 11.5조원 美반도체 동맹…5G 모뎀 메모리 공급"
+        }
+      ]
+    },
+    {
+      "term": "급등",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "美기술주, 마이크론-애플 계약·中 협력설에 급등"
+        },
+        {
+          "source": "yna",
+          "title": "국제유가, 美 원유재고 감소·중동 유조선 피격에 3% 안팎 급등"
+        }
+      ]
+    },
+    {
+      "term": "작업자",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "남양주 건설자재 야적장서 파이프에 깔린 50대 작업자 숨져"
+        },
+        {
+          "source": "yna",
+          "title": "밀양 벌목 현장서 40대 작업자 나무에 맞아 숨져"
+        }
+      ]
+    },
+    {
+      "term": "코스피",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[팩트체크] 낙폭 클수록 회복도 늦다?…46년 코스피 기록 보니"
+        },
+        {
+          "source": "yna",
+          "title": "[코스피·코스닥 전 거래일(16일) 주요공시]"
+        }
+      ]
+    },
+    {
+      "term": "기온",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "전북 흐리고 오전까지 비…낮 기온 6∼8도"
+        },
+        {
+          "source": "yna",
+          "title": "부산·울산·경남 오전까지 곳곳 비…낮 기온 7~11도"
+        }
+      ]
+    },
+    {
+      "term": "곳곳",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "부산·울산·경남 오전까지 곳곳 비…낮 기온 7~11도"
+        },
+        {
+          "source": "yna",
+          "title": "전국 흐리고 곳곳 비·눈…강원 산지에 최대 10㎝ 눈"
+        }
+      ]
+    },
+    {
+      "term": "또는",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "충북 흐리고 오전까지 비 또는 눈…강풍 주의"
+        },
+        {
+          "source": "yna",
+          "title": "대구·경북, 강한 바람에 5mm 안팎의 비 또는 눈…낮 최고 11도"
+        }
+      ]
+    },
+    {
+      "term": "엔비디아칩",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "중국군 비기밀 입찰 살펴보니…곳곳에 '엔비디아칩' 확보 시도"
+        },
+        {
+          "source": "yna",
+          "title": "트럭째 털린 2천700억원 엔비디아칩…美고속도로 한복판서 회수"
+        }
+      ]
+    },
+    {
+      "term": "건강관리",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "건강관리 열풍에 차 마시는 2030…겨울에도 아이스티 '불티'"
+        },
+        {
+          "source": "yna",
+          "title": "건강관리 앱 시장, 대형 플랫폼 주춤하고 특화앱 약진"
+        }
+      ]
+    },
+    {
+      "term": "안팎",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "제주 낮까지 가끔 비…한라산에 눈 1㎝ 안팎"
+        },
+        {
+          "source": "yna",
+          "title": "국제유가, 美 원유재고 감소·중동 유조선 피격에 3% 안팎 급등"
+        }
+      ]
+    },
+    {
+      "term": "원민경",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "[일문일답] 원민경 \"내년 목표는 관계성 범죄로부터 안전한 환경\""
+        },
+        {
+          "source": "yna",
+          "title": "원민경 \"청소년 임신중지약 사용시 보호자 동의 여부 검토\""
+        }
+      ]
+    },
+    {
+      "term": "행사",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "강제퇴거 대신 새 보금자리 해든집으로…서울시, 입주 1년 행사"
+        },
+        {
+          "source": "yna",
+          "title": "롯데 백화점·아울렛, 27일까지 스포츠·레저 특가 행사"
+        }
+      ]
+    },
+    {
+      "term": "대설주의보",
+      "total": 2,
+      "sourceCount": 1,
+      "sources": [
+        "yna"
+      ],
+      "examples": [
+        {
+          "source": "yna",
+          "title": "강원 홍천평지에 대설주의보…화천 등 8곳 대설주의보 유지"
+        },
+        {
+          "source": "yna",
+          "title": "강원 양구산지에 대설주의보…화천 등 7곳 대설주의보 유지"
         }
       ]
     }
